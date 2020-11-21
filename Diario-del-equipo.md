@@ -10,6 +10,7 @@
 * Adrián Gracia Barroso
 * Moisés Pantión Loza
 * Miguel Ángel Pantoja Bas
+* Manuel Sánchez Rodríguez
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: TR
 * Total de reuniones presenciales: TRP
