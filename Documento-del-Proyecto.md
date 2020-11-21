@@ -10,6 +10,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 | [Cote Medina, Carlos](https://github.com/carcotmed) | HH | XX | YY | ZZ | II | Descripción breve |
 | [Pantión Loza, Moisés](https://github.com/moipanloz) | HH | XX | YY | ZZ | II | Descripción breve |
+| [Pantoja Bas, Miquel Ángel](https://github.com/miguelpantoja89) | HH | XX | YY | ZZ | II | Descripción breve |
 | [Barba Roque, Enrique](https://github.com/enriquebarba97) | HH | XX | YY | ZZ | II | Descripción breve |
 | [Sánchez Rodríguez, Manuel](https://github.com/mansanrod4) | HH | XX | YY | ZZ | II | Descripción breve |
 | [Gracia Barroso, Adrián](https://github.com/adrgrabar) | HH | XX | YY | ZZ | II | Descripción breve |
