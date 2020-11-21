@@ -1,23 +1,23 @@
-# Resumen Ejecutivo
+## Resumen Ejecutivo
 
-# Indicadores del Proyecto
+## Indicadores del Proyecto
 
-# Integración con otros Equipos
+## Integración con otros Equipos
 
-# Descripción del Sistema
+## Descripción del Sistema
 
-# Visión global del proceso de desarrollo
+## Visión global del proceso de desarrollo
 
-# Entorno de desarrollo
+## Entorno de desarrollo
 
-# Gestión de incidencias
+## Gestión de incidencias
 
-# Gestión del código fuente
+## Gestión del código fuente
 
-# Gestión de la construcción e integración continua
+## Gestión de la construcción e integración continua
 
-# Gestión de liberaciones, despliegue y entregas
+## Gestión de liberaciones, despliegue y entregas
 
-# Ejercicio de propuesta de cambio
+## Ejercicio de propuesta de cambio
 
-# Conclusiones y trabajo futuro
+## Conclusiones y trabajo futuro
