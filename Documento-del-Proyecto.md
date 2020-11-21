@@ -8,10 +8,6 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-| [Barba Roque, Enrique](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve |
-| [Sánchez Rodríguez, Manuel](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve |
-| [Pantión Loza, Moisés](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve |
-| [Gracia Barroso, Adrián](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve |
 | [Cote Medina, Carlos](https://github.com/carcotmed) | HH | XX | YY | ZZ | II | Descripción breve |
 | **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve |
 
@@ -26,7 +22,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
 
-* Comité de logística ([Barba Roque, Enrique](https://github.com/nombredeusuariodegithub)): coordinador del comité de logística.
+* Comité de logística (Enrique): coordinador del comité de logística.
 * Comité de programa ([Cote Medina, Carlos](https://github.com/carcotmed)): integrante del comité de programa. 
 
 ## Descripción del sistema (1.500 palabras aproximadamente)
