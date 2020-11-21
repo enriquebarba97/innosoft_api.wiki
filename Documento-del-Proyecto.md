@@ -9,6 +9,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 | [Cote Medina, Carlos](https://github.com/carcotmed) | HH | XX | YY | ZZ | II | Descripción breve |
+| [Pantión Loza, Moisés](https://github.com/moipanloz) | HH | XX | YY | ZZ | II | Descripción breve |
 | **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
