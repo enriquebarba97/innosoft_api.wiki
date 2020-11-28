@@ -1,22 +1,33 @@
 # Innosoft Api
-* Grupo
-* ID de opera
-* curso 2020/2021
+* Grupo **TODO**
+* ID de opera:
+* Curso 2020/2021
 * Asignatura: Evolución y gestión de la configuración.
-* M1
+* Milestone en el que se entrega la documentación: M1
+
 # Miembros del grupo:
-* Enrique Barba Roque
-* Carlos Cote Medina
-* Adrián Gracia Barroso
-* Moisés Pantión Loza
-* Miguel Ángel Pantoja Bas
-* Manuel Sánchez Rodríguez
+* Barba Roque, Enrique 
+* Cote Medina, Carlos 
+* Gracia Barroso, Adrián 
+* Pantión Loza, Moisés 
+* Pantoja Bas, Miguel Ángel 
+* Sánchez Rodríguez, Manuel 
+
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: TR
-* Total de reuniones presenciales: TRP
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de reuniones: 2
+* Total de reuniones presenciales: 0
+* Total de reuniones virtuales: 2
+* Total de tiempo empleado en reuniones presenciales: 0 horas 0 minutos
+* Total de tiempo empleado en reuniones virtuales: 3 horas 30 minutos
+
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-## ACTAs 2020/2021
-* Poner enlace acta
+## ACTA 2020-01
+* Asistentes
+  * Barba Roque, Enrique 
+  * Cote Medina, Carlos 
+  * Gracia Barroso, Adrián 
+  * Pantión Loza, Moisés 
+  * Pantoja Bas, Miguel Ángel 
+
+* Acuerdos tomados
+  * Acuerdo 2020-01-01: Para el proyecto se utilizará el lenguaje Python, haciendo uso del framework Django y de la base de datos Postgres, ya que son las tecnologías que se están viendo en clase y pensamos que sería correcto seguir aprendiendo a usarlas.
