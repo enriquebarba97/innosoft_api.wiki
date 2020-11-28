@@ -1,0 +1,19 @@
+# InnoSoft API
+
+* Grupo 1 (1 o 2 según sea mañana o tarde)
+* ID de opera: **to be assigned**
+* Curso escolar: 2020/2021
+* Asignatura: Evolución y gestión de la configuración
+* Milestone en el que se entrega la documentación: M3/M4
+
+# Miembros del equipo: 
+(TODO escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación))
+* Barba Roque, Enrique
+* Cote Medina, Carlos
+* Gracia Barroso, Adrián
+* Pantión Loza, Moisés
+* Pantoja Bas, Miguel Ángel
+* Sánchez Rodríguez, Manuel
+
+# Enlaces de interés:
+* [Repositorio del código](https://github.com/enriquebarba97/innosoft_api)
