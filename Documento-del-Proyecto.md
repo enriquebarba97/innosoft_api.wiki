@@ -25,9 +25,9 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ## Integración con otros Equipos
 
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
+Aunque no nos hemos integrado con ningún equipo como tal, si que nos hemos puesto a colaborar con ciertos miembros del staff de las jornadas InnoSoft. Además, tenemos la suerte de que contamos con dos miembros del staff en nuestro propio equipo:
 
-* Comité de logística (Enrique): coordinador del comité de logística.
+* Comité de logística ([Barba Roque, Enrique]()): coordinador del comité de logística.
 * Comité de programa ([Cote Medina, Carlos](https://github.com/carcotmed)): integrante del comité de programa. 
 
 ## Descripción del sistema (1.500 palabras aproximadamente)
