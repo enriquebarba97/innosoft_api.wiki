@@ -32,8 +32,7 @@
   * Pantión Loza, Moisés 
   * Pantoja Bas, Miguel Ángel 
 
-**Motivo**
-Reunión inicial para acordar aspectos del proyecto y conocer al equipo
+**Motivo**: Reunión inicial para acordar aspectos del proyecto y conocer al equipo
 
 * Acuerdos tomados
   * Acuerdo 2020-01-01: Para el proyecto se utilizará el lenguaje Python, haciendo uso del framework Django y de la base de datos Postgres, ya que son las tecnologías que se están viendo en clase y pensamos que sería correcto seguir aprendiendo a usarlas.
@@ -50,8 +49,7 @@ Reunión inicial para acordar aspectos del proyecto y conocer al equipo
   * Pantoja Bas, Miguel Ángel 
   * Sánchez Rodríguez, Manuel
 
-**Motivo**
-Reunión para la realización del vídeo en equipo para demostrar el avance del proyecto
+**Motivo**: Reunión para la realización del vídeo en equipo para demostrar el avance del proyecto
 
 * Acuerdos tomados
   * No hay acuerdos
@@ -68,8 +66,7 @@ Reunión para la realización del vídeo en equipo para demostrar el avance del 
   * Pantoja Bas, Miguel Ángel 
   * Sánchez Rodríguez, Manuel
 
-**Motivo**
-Reunión para la planificación del trabajo y división en tareas
+**Motivo**: Reunión para la planificación del trabajo y división de tareas
 
 * Acuerdos tomados
   * Acuerdo 2020-03-01: Se acuerda utilizar el framework "Django REST Framework"
@@ -87,8 +84,7 @@ Reunión para la planificación del trabajo y división en tareas
   * Pantoja Bas, Miguel Ángel 
   * Sánchez Rodríguez, Manuel
 
-**Motivo**
-Reunión para continuar trabajando sobre el proyecto y reasignación de tareas debido al cambio anterior
+**Motivo**: Reunión para continuar trabajando sobre el proyecto y reasignación de tareas debido al cambio anterior
 
 * Acuerdos tomados
   * No hay acuerdos
