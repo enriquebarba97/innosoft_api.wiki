@@ -27,7 +27,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 Aunque no nos hemos integrado con ningún equipo como tal, si que nos hemos puesto a colaborar con ciertos miembros del staff de las jornadas InnoSoft. Además, tenemos la suerte de que contamos con dos miembros del staff en nuestro propio equipo:
 
-* Comité de logística ([Barba Roque, Enrique]()): coordinador del comité de logística.
+* Comité de logística ([Barba Roque, Enrique](https://github.com/enriquebarba97)): coordinador del comité de logística.
 * Comité de programa ([Cote Medina, Carlos](https://github.com/carcotmed)): integrante del comité de programa. 
 
 ## Descripción del sistema (1.500 palabras aproximadamente)
