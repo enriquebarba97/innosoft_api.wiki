@@ -69,14 +69,15 @@ Reunión para la realización del vídeo en equipo para demostrar el avance del 
   * Sánchez Rodríguez, Manuel
 
 **Motivo**
-Reunión para la realización del vídeo en equipo para demostrar el avance del proyecto
+Reunión para la planificación del trabajo y división en tareas
 
 * Acuerdos tomados
-  * No hay acuerdos
+  * Acuerdo 2020-03-01: Se acuerda utilizar el framework "Django REST Framework"
+  * Acuerdo 2020-03-02: Se cambia la estructura del proyecto debido a ciertas confusiones entre los miembros del equipo
 
-## ACTA 2020-03
+## ACTA 2020-04
 
-**Fecha:** 28/11/2020
+**Fecha:** 08/12/2020
 
 * Asistentes
   * Barba Roque, Enrique 
@@ -87,7 +88,7 @@ Reunión para la realización del vídeo en equipo para demostrar el avance del 
   * Sánchez Rodríguez, Manuel
 
 **Motivo**
-Reunión para la realización del vídeo en equipo para demostrar el avance del proyecto
+Reunión para continuar trabajando sobre el proyecto y reasignación de tareas debido al cambio anterior
 
 * Acuerdos tomados
   * No hay acuerdos
