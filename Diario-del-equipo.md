@@ -29,5 +29,23 @@
   * Pantión Loza, Moisés 
   * Pantoja Bas, Miguel Ángel 
 
+* Motivo
+  Reunión inicial para acordar aspectos del proyecto y conocer al equipo
+
 * Acuerdos tomados
   * Acuerdo 2020-01-01: Para el proyecto se utilizará el lenguaje Python, haciendo uso del framework Django y de la base de datos Postgres, ya que son las tecnologías que se están viendo en clase y pensamos que sería correcto seguir aprendiendo a usarlas.
+
+## ACTA 2020-02
+* Asistentes
+  * Barba Roque, Enrique 
+  * Cote Medina, Carlos 
+  * Gracia Barroso, Adrián 
+  * Pantión Loza, Moisés 
+  * Pantoja Bas, Miguel Ángel 
+  * Sánchez Rodríguez, Manuel
+
+* Motivo
+  Reunión para la realización del vídeo en equipo para demostrar el avance del proyecto
+
+* Acuerdos tomados
+  * No hay acuedos
