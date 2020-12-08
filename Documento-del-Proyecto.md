@@ -30,6 +30,8 @@ Aunque no nos hemos integrado con ningún equipo como tal, si que nos hemos pues
 * Comité de logística ([Barba Roque, Enrique](https://github.com/enriquebarba97)): coordinador del comité de logística.
 * Comité de programa ([Cote Medina, Carlos](https://github.com/carcotmed)): integrante del comité de programa. 
 
+Esta organización ha sido bastante importante a la hora de obtener información sobre el funcionamiento interno de las jornadas, ya que de esta forma hemos podido tener de primera mano (especialmente con nuestros dos miembros que pertenecen a las jornadas) información relevante que nos ha permitido desarrollar la idea principal de forma rápida y sabiendo lo que se podía hacer y lo que no para posteriormente, proceder con el desarrollo.
+
 ## Descripción del sistema (1.500 palabras aproximadamente)
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
