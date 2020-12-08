@@ -23,7 +23,7 @@
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2020-01
 
-Fecha:
+**Fecha:** 01/11/2020
 
 * Asistentes
   * Barba Roque, Enrique 
@@ -32,7 +32,7 @@ Fecha:
   * Pantión Loza, Moisés 
   * Pantoja Bas, Miguel Ángel 
 
-#Motivo
+**Motivo**
 Reunión inicial para acordar aspectos del proyecto y conocer al equipo
 
 * Acuerdos tomados
@@ -40,7 +40,7 @@ Reunión inicial para acordar aspectos del proyecto y conocer al equipo
 
 ## ACTA 2020-02
 
-Fecha: 4/11/2020
+**Fecha:** 4/11/2020
 
 * Asistentes
   * Barba Roque, Enrique 
@@ -50,13 +50,16 @@ Fecha: 4/11/2020
   * Pantoja Bas, Miguel Ángel 
   * Sánchez Rodríguez, Manuel
 
-#Motivo
+**Motivo**
 Reunión para la realización del vídeo en equipo para demostrar el avance del proyecto
 
 * Acuerdos tomados
   * No hay acuerdos
 
 ## ACTA 2020-03
+
+**Fecha:** 21/11/2020
+
 * Asistentes
   * Barba Roque, Enrique 
   * Cote Medina, Carlos 
@@ -65,7 +68,25 @@ Reunión para la realización del vídeo en equipo para demostrar el avance del 
   * Pantoja Bas, Miguel Ángel 
   * Sánchez Rodríguez, Manuel
 
-#Motivo
+**Motivo**
+Reunión para la realización del vídeo en equipo para demostrar el avance del proyecto
+
+* Acuerdos tomados
+  * No hay acuerdos
+
+## ACTA 2020-03
+
+**Fecha:** 28/11/2020
+
+* Asistentes
+  * Barba Roque, Enrique 
+  * Cote Medina, Carlos 
+  * Gracia Barroso, Adrián 
+  * Pantión Loza, Moisés 
+  * Pantoja Bas, Miguel Ángel 
+  * Sánchez Rodríguez, Manuel
+
+**Motivo**
 Reunión para la realización del vídeo en equipo para demostrar el avance del proyecto
 
 * Acuerdos tomados
