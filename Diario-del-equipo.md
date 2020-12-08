@@ -64,7 +64,6 @@
   * Gracia Barroso, Adrián 
   * Pantión Loza, Moisés 
   * Pantoja Bas, Miguel Ángel 
-  * Sánchez Rodríguez, Manuel
 
 **Motivo**: Reunión para la planificación del trabajo y división de tareas
 
