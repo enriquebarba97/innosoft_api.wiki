@@ -1,6 +1,9 @@
 ## Registro de cambios
 
-tabla
+| Fecha | Descripción |
+| ----- | ----------- |
+| 27/11/2020 | Se cambia la comunicación principal a Slack, se añade un registro de cambios, se añaden más casos críticos en el apartado de sanciones, se añade el apartado de coordinación con InnoSoft, se añade el apartado alcance del proyecto |
+| 02/11/2021 | Versión inicial del documento |
 
 ## Alcance del proyecto
 
