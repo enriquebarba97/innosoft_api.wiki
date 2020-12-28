@@ -146,7 +146,7 @@ La estrategia de commits consiste en el uso de un dialecto común para poder sab
 
 ### Comunicación durante el desarrollo
 
-Para comunicarnos entre nosotros usamos **Whatsapp** debido a su comodidad, además de esto, realizamos reuniones semanales para discutir los avances realizados, ayudar a las personas que se encuentran atascadas y, normalmente, trabajar en grupo. Para las reuniones, debido a la situación en la que nos encontramos por la pandemia mundial del Covid-19, usamos la aplicación **Discord**, en la que podemos hacer llamadas grupales y compartir pantalla para poder exponer información o problemas a los compañeros y poder comunicarnos de manera eficaz.
+Para comunicarnos entre nosotros usamos **Telegram** debido a su comodidad, además de esto, realizamos reuniones semanales para discutir los avances realizados, ayudar a las personas que se encuentran atascadas y, normalmente, trabajar en grupo. Para las reuniones, debido a la situación en la que nos encontramos por la pandemia mundial del Covid-19, usamos la aplicación **Discord**, en la que podemos hacer llamadas grupales y compartir pantalla para poder exponer información o problemas a los compañeros y poder comunicarnos de manera eficaz.
 
 
 ## Entorno de desarrollo (800 palabras aproximadamente)
