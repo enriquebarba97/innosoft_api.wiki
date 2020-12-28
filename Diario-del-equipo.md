@@ -14,11 +14,11 @@
 * Sánchez Rodríguez, Manuel 
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: 4
+* Total de reuniones: 5
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 4
+* Total de reuniones virtuales: 5
 * Total de tiempo empleado en reuniones presenciales: 0 horas 0 minutos
-* Total de tiempo empleado en reuniones virtuales: 5 horas 15 minutos
+* Total de tiempo empleado en reuniones virtuales: 5 horas 15 minutos + R5
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2020-01
@@ -87,3 +87,19 @@
 
 * Acuerdos tomados
   * No hay acuerdos
+
+## ACTA 2020-05
+
+**Fecha:** 28/12/2020
+
+* Asistentes
+  * Barba Roque, Enrique 
+  * Cote Medina, Carlos 
+  * Gracia Barroso, Adrián 
+  * Pantión Loza, Moisés 
+  * Pantoja Bas, Miguel Ángel 
+
+**Motivo**: Reunión para continuar trabajando sobre el proyecto, asignación de nuevas tareas y decisión del intervalo de tiempo para el M2
+
+* Acuerdos tomados
+  * Se decide que la defensa del M2 la realizaremos el 07/01/2021 a las 17:50
