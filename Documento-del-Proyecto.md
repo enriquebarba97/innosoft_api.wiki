@@ -79,7 +79,6 @@ Su uso sería el siguiente entonces: un usuario ya registrado en el sistema se i
 4. Por ultimo, el día de la ponencia ha de asistir a la charla y verificar su asistencia mediante el escaneo del código QR que le facilitara el moderador de la ponencia. En caso de que no se escanee el código, no se verificará la asistencia y por lo tanto será como si no hubiese asistido.
 5. Finalmente, un miembro del staff de las jornadas puede acceder a la lista de asistentes de una ponencia o bien listar las ponencias a las que ha asistido un usuario para realizar recuento.
 
-TODO: hasta ahora van 970 palabras
 
 ### Descripción técnica:
 
@@ -153,13 +152,36 @@ Para comunicarnos entre nosotros usamos **Telegram** debido a su comodidad, adem
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
 ## Gestión de incidencias (1.500 palabras aproximadamente) Miguel
-### Gestión de incidencias internas:
+En esta sección abordaremos cual ha sido nuestro plan de gestión de incidencias a la hora de abordar este proyecto.
+### Gestión de incidencias internas: 
+Enunciemos pues cuales son los pasos para seguir a la hora de realizar la gestión de incidencias que se producen internamente dentro de nuestro grupo de desarrollo, en definitiva, cual sería el flujo de la gestión de la incidencia.
 #### Guía de cómo y cuando crear incidencias:
+En primer lugar, se debe detectar la incidencia lo antes posible y así minimizar el alance de las consecuencias de la misma.  Las incidencias son reportadas inmediatamente son detectadas a través de varios canales: Telegram y discord. De esta forma, garantizamos con certeza el día que fue detectada y que todos los miembros que componen el grupo de desarrollo se encuentran al tanto de la detección de dicha incidencia. Si la incidencia tuviera relación con algún commit se debería reflejar en el registro de que commit se trata proporcionando su identificador.
+
+En segundo lugar, se debe registrar la incidencia de forma individual incluyendo la mayor cantidad de información disponible para así disponer de datos que puedan ayudar en si resolución. El registro contiene información de vital importancia sobre la incidencia, tales como si hay un commit relacionado con la misma, el estado, el tipo de incidencia que es, la prioridad, una descripción detallada, el día que se abrió, quien informó de su existencia, a quien se le asigna su resolución y la cantidad de días que ha estado abierto hasta su resolución. Estos últimos datos se deben cumplimentar a lo largo del ciclo de vida de la incidencia por diferentes miembros del equipo.
+
+En tercer lugar, el miembro adecuado debe categorizar la incidencia ya que categorizarla y describir de que tipo es la incidencia nos permite en primer lugar clasificarlos, nos permite priorizar los problemas y nos proporciona también un seguimiento preciso de los diferentes incidentes ya que una vez que clasificamos los diferentes incidentes surgen patrones que nos permitirán cuantificar con qué frecuencia pueden darse nuevos incidentes y señalar tendencias.
+
+En cuarto lugar, procederemos a priorizar las incidencias, para ello, debemos evaluar si un incidente puede ser solucionado de forma inmediata o si es necesario de la intervención de otro miembro del equipo. La prioridad de un incidente estará determinada, como ya hemos comentado, por el impacto que pueda suponer a los diferentes miembros de desarrollo, por tanto, el impacto lo entendemos como la medida del alcance del daño potencial que el incidente puede provocar.
+
+Por tanto, definiremos que los incidentes graves, por ejemplo, deben ser solucionados en un tiempo menor debido a su impacto, de esta forma los priorizaremos por encima de otros incidentes.  Por el contrario, los incidentes con baja prioridad serán aquellos que no supongan un impacto fuerte al desempeño de los diferentes miembros. Finalmente, los incidentes de prioridad media suponen un impacto, afectan a algunos miembros e interrumpen el trabajo hasta cierto punto.
+
+Finalmente, una vez que ya hemos identificado, definido el tipo, asignado una prioridad de resolución y esta debidamente registrado podemos pasar a la resolución de la incidencia.
+
+Una vez que empezamos a resolver la incidencia, debemos realizar un diagnóstico inicial de la misma. Una vez realizado el diagnóstico inicial es importante investigar y una vez que sabemos y se confirma que la hipótesis inicial del incidente se confirma ya podemos pasar a la resolución.
+Una vez encontremos la solución para la incidencia, esta debe ser aplicada realizando las pruebas necesarias para asegurar que la solución aplicada sea óptima y quede resuelta.
+
+Cuando ya hayamos resuelto la incidencia, podremos pasar a la fase de cierre del incidente. Dentro de esta fase, actualizaremos el registro reflejando el nuevo estado y los días que ha ocupado para su resolución.
+
 #### Elementos de una incidencia:
-* Prioridad de la incidencia:
-* Estado de la incidencia:
-* Tipo de incidencia:
-* Roles asignados a la gestión de la incidencia:
+* Prioridad de la incidencia: Definiremos la escala de la prioridad de los incidentes en graves, medios y bajos atendiendo siempre al tipo de incidencia que se trate a la hora de determinar la prioridad en la resolución de los mismos.
+
+* Estado de la incidencia: Definiremos el estado de la incidendia en abierta o cerrada, para referirnos si se trata de una  incidencia que todavía no ha sido atendida y resuelta y  para aquellas que ya han sido resueltas respectivamente.
+
+* Tipo de incidencia: Definiremos los incidentes en cuatro tipos. Incidentes críticos, incidentes altos, incidentes medios e incidentes bajos. Para definir de qué tipo es cada incidencia, nos basaremos en la cantidad de miembros del equipo que se vean afectados y el nivel de interrupción que esté causando dicho incidente. Este campo servirá para definir la prioridad que se le otorgue a una incidencia.
+
+* Roles asignados a la gestión de la incidencia: Definiremos los roles que intervienen en el proceso de resolución de la incidencia, entendiendo el rol encargado de solventarla, el encargado de documentarla y el que la ha detectado.
+
 #### Plantilla para la creación de incidencias:
 Las nuevas incidencias se deben registrar utilizando la siguiente plantilla:
 | #Incidencia | Commit relacionado | Estado | Tipo | Prioridad | Descripción | Abierto el día | Informado por | Asignado a | Fecha de resolución | Cantidad de días abierto |
@@ -167,6 +189,12 @@ Las nuevas incidencias se deben registrar utilizando la siguiente plantilla:
 |             |                    |        |      |           |             |                |               |            |                     |                          |
 |             |                    |        |      |           |             |                |               |            |                     |                          |
 ### Gestión de incidencias externas:
+En nuestro caso, no nos encontramos directamente con incidencias externas recibidas por otros grupos puesto que no nos coordinamos con otros grupos que estén realizando algún tipo de incremento en un subsistema de Decide ya que nuestro desarrollo parte de cero y solamente dependemos exclusivamente de coordinarnos con los comités de las jornadas innosoft. La coordinación con dichos comités ha sido fluida debido al hecho que dos miembros de nuestro grupo de desarrollo pertenecen a dichos comités con una posición relevante en los mismos.
+### Ejemplo de gestión de incidencia:
+| #Incidencia | Commit relacionado            | Estado  | Tipo            | Prioridad | Descripción                                                                                                                                                | Abierto el día           | Informado por | Asignado a    | Fecha de resolución     | Cantidad de días abierto |
+|-------------|-------------------------------|---------|-----------------|-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|---------------|---------------|-------------------------|--------------------------|
+|      4      | Merge sistema de Registro #40 | Cerrada | Incidente medio |   Media   | Al realizar las pruebas de programa surge un error debido a los permisos de acceso al contenido debido que no se encuentran  disponibles. Adjunto error (Creating test database for alias 'default'...)             | 27 de Diciembre  de 2020 |  Carlos Cote  | Enrique Barba | 28 de Diciembre de 2020 |           1 día          |
+
 ## Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Proceso de integración continua que usa
