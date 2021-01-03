@@ -14,11 +14,11 @@
 * Sánchez Rodríguez, Manuel 
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: 5
+* Total de reuniones: 6
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 5
+* Total de reuniones virtuales: 6
 * Total de tiempo empleado en reuniones presenciales: 0 horas 0 minutos
-* Total de tiempo empleado en reuniones virtuales: 7 horas 35 minutos
+* Total de tiempo empleado en reuniones virtuales: 7 horas 35 minutos + 6
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2020-01
