@@ -102,4 +102,20 @@
 **Motivo**: Reunión para continuar trabajando sobre el proyecto, asignación de nuevas tareas y decisión del intervalo de tiempo para el M2
 
 * Acuerdos tomados
-  * Se decide que la defensa del M2 la realizaremos el 07/01/2021 a las 17:50
+  * Acuerdo 2020-05-01: Se decide que la defensa del M2 la realizaremos el 07/01/2021 a las 17:50
+
+## ACTA 2020-06
+
+**Fecha:** 03/01/2021
+
+* Asistentes
+  * Barba Roque, Enrique 
+  * Cote Medina, Carlos 
+  * Gracia Barroso, Adrián 
+  * Pantión Loza, Moisés 
+  * Pantoja Bas, Miguel Ángel 
+
+**Motivo**: Reunión para distribuir lo que queda de trabajo, poner cosas en común y tratar con sanciones hacia un miembro del equipo
+
+* Acuerdos tomados
+  * Acuerdo 2021-06-01: Dado que Manuel Sánchez Rodríguez no ha participado en el proyecto, no ha mostrado interés, apenas ha tenido comunicación con el resto del equipo y ha delegado sus tareas en los demás miembros, hemos decidido ponernos en contacto con el tutor para comunicarle la situación y dejar constancia.
