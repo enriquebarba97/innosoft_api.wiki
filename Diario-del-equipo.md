@@ -118,4 +118,4 @@
 **Motivo**: Reunión para distribuir lo que queda de trabajo, poner cosas en común y tratar con sanciones hacia un miembro del equipo
 
 * Acuerdos tomados
-  * Acuerdo 2021-06-01: Dado que Manuel Sánchez Rodríguez no ha participado en el proyecto, no ha mostrado interés, apenas ha tenido comunicación con el resto del equipo y ha delegado sus tareas en los demás miembros, hemos decidido ponernos en contacto con el tutor para comunicarle la situación y dejar constancia.
+  * Acuerdo 2021-06-01: Dado que Manuel Sánchez Rodríguez no ha participado en el proyecto, no ha mostrado interés, apenas ha tenido comunicación con el resto del equipo y ha abandonado sus tareas de forma que los demás miembros han tenido que hacerse cargo, hemos decidido ponernos en contacto con el tutor para comunicarle la situación y dejar constancia.
