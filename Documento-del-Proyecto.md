@@ -204,7 +204,7 @@ En nuestro caso, no nos encontramos directamente con incidencias externas recibi
 |-------------|-------------------------------|---------|-----------------|-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|---------------|---------------|-------------------------|--------------------------|
 |      4      | Merge sistema de Registro #40 | Cerrada | Incidente medio |   Media   | Al realizar las pruebas de programa surge un error debido a los permisos de acceso al contenido debido que no se encuentran  disponibles. Adjunto error (Creating test database for alias 'default'...)             | 27 de Diciembre  de 2020 |  Carlos Cote  | Enrique Barba | 28 de Diciembre de 2020 |           1 día          |
 
-## Gestión del código fuente (1.500 palabras aproximadamente)
+## Gestión del código fuente (1.500 palabras aproximadamente) - COTE
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
 * _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
@@ -222,8 +222,8 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 * Proceso definido para las entregas
 * Política de nombrado e identificación de los entregables
 
-## Ejercicio de propuesta de cambio
+## Ejercicio de propuesta de cambio - 
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
-## Conclusiones y trabajo futuro
+## Conclusiones y trabajo futuro - MOI o LIBRE
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
