@@ -158,7 +158,40 @@ Para comunicarnos entre nosotros usamos **Telegram** debido a su comodidad, adem
 
 
 ## Entorno de desarrollo (800 palabras aproximadamente)
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+
+El entorno de desarrollo que se ha utilizado por parte del equipo ha sido [Visual Studio Code](https://code.visualstudio.com/download) con la extensión para [Python](https://www.python.org/) (v2020.12.424452561) con la versión de python 3.8 tanto para sistemas operativos Windows 10 como Ubuntu 20.04. Para no tener problemas con las dependencias de este proyecto con las dependencias de otros proyectos en desarrollo presentes en nuestras máquinas utilizamos un [entorno virtual](https://docs.python.org/es/3/library/venv.html), en el que instalamos todas las dependencias proveyendo un nivel superior de encapsulación. Para la gestión del código fuente utilizamos la herramienta [git](https://git-scm.com/). Una vez trabajando en Visual studio Code se debe ejecutar el siguiente comando para seleccionar la versión de Python presente en nuestro entorno virtual:
+*  `Ctrl + Shift + P`
+* Escribir select python   interpreter y seleccionar el ejecutable de la versión de Python que se esté utilizando en el entorno virtual. 
+
+Frecuentemente surgen problemas con pylint relacionadas con Visual Studio Code que se solucionan de la siguiente manera:
+*  `Ctrl + Shift + P`
+* Se busca el siguiente fichero `Preferences: Open Settings (JSON)`
+* Dentro de ese fichero se añade la siguiente línea : `"python.linting.pylintArgs": ["--generate-members"] `
+
+Actualmente se utiliza una base de datos sqlite3. Para poder acceder a la base de datos y realizar operaciones se puede realizar de dos maneras distintas, una interactiva mediante el uso de [DB Browser](https://sqlitebrowser.org/) o por terminal mediante el uso del siguiente comando que nos permite acceder al terminal para aplicar transacciones sobre la base de datos sqlite:
+* `python manage.py dbshell`
+
+Una vez dentro podemos realizar diferentes transacciones como por ejemplo la siguiente para cambiar el nombre de las tablas después de haber realizado un rename de una app:
+* `UPDATE django_content_type SET app_label='<NewAppName>' WHERE app_label='<OldAppName>';`
+* `ALTER TABLE <oldAppName>_modelName RENAME TO <newAppName>_modelName;`
+* `UPDATE django_migrations SET app='<NewAppName>' WHERE app='<OldAppName>';`
+
+
+A parte de la utilización del lenguaje de programación python, se han utilizado las siguientes dependencias que quedan presentes en el fichero requirements:
+
+* Django con v3.1.1 que es el framework de desarrollo utilizado y Django rest framework con versión v3.12.2 que es un toolkit para la creación de Web APIs. 
+* Para la autenticación y protección de los contenidos presentes en la API se ha utilizado django rest auth y djoser, con las versiones v0.9.4 y v2.1.0 respectivamente, permitiéndonos crear una API que utiliza Token para la autenticación facilitando de esta manera que la API sea stateless.
+*  Para ver el coverage de la aplicación utilizamos Codacy y para ello es necesario utilizar la dependencia coverage con la versión v5.3.
+* Para una de las aplicaciones que componen el la API trabaja con códigos qr, por este motivo necesitamos las siguientes dependencias pycryptodome, qrcode y Pillow con las versiones v3.9.9, v6.1 y v8.0.1 respectivamente. 
+* Finalmente, contamos con una dependencia para el control del campo phone del modelo de Ponentes que es django phone field con la versión v1.8.1 y la dependencia drf-yasg para realizar la documentación de la API utilizando [Swagger](https://swagger.io/) con la versión v1.20.0 .
+
+Los pasos para instalar el sistema desarrollado para innosoft API son los siguientes:
+
+* En primer lugar, ejecutar el siguiente comando para instalar todas las dependencias del sistema:`pip install -r requirements.txt`
+
+A continuación, se debe ejecutar el script de setup presente en la app de registro dentro del directorio de management/commands que por dentro ejecuta una serie de comandos. En primer lugar, prepara las migraciones de registro y las aplica. A continuación, se invoca un comando customizado, el group.py, que se encarga de crear los grupos necesarios por defecto que son los de administrador, moderador, staff y participante. Posteriormente, se ejecuta un migrate de los elementos por defecto, y se crean y aplican las migraciones de las aplicaciones de participación y programa. Para acabar, se ejecuta otro comando customizado que se encarga de crear nuestro usuario administrador, una vez finalizado este comando se lanza el proyecto en local.
+
+Una vez que se ha lanzado el proyecto, es necesario el uso de la herramienta de [Postman](https://www.postman.com/) para comprobar el uso de la API y para poder realizar las diferentes peticiones.
 
 ## Gestión de incidencias
 En esta sección abordaremos cual ha sido nuestro plan de gestión de incidencias a la hora de abordar este proyecto.
