@@ -53,6 +53,6 @@ Si no se cumplieran alguno de los aspectos anteriores, se tomarán las siguiente
 
 Dado que el proyecto está pensado para ayudar al desarrollo de las jornadas InnoSoft, nos hemos puesto en contacto con parte de la dirección para recabar información que podamos necesitar en el desarrollo del mismo. De esta forma, no solo podemos recoger requisitos e información de cara al desarrollo del proyecto, sino que además nos sirve de enlace directo con las jornadas, teniendo así un “cliente” al que poder enseñar el progreso del proyecto y que puede aportar opiniones y cambios desde su punto de vista desde el interior del comité de las jornadas. Para llevar esto a cabo nos hemos puesto en contacto con Elena España González, coordinadora del comité de Comunicación.
 
-Además, contamos en nuestro equipo con tres miembros de la organización de las jornadas InnoSoft 20/21, por lo que disponemos de información tanto desde fuera del equipo como desde dentro. Estas personas son:
+Además, contamos en nuestro equipo con dos miembros de la organización de las jornadas InnoSoft 20/21, por lo que disponemos de información tanto desde fuera del equipo como desde dentro. Estas personas son:
 * Enrique Barba Roque - Coordinador del comité de Logística
 * Carlos Cote Medina - Participante en el comité de Programa
