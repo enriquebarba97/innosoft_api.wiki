@@ -55,5 +55,4 @@ Dado que el proyecto está pensado para ayudar al desarrollo de las jornadas Inn
 
 Además, contamos en nuestro equipo con tres miembros de la organización de las jornadas InnoSoft 20/21, por lo que disponemos de información tanto desde fuera del equipo como desde dentro. Estas personas son:
 * Enrique Barba Roque - Coordinador del comité de Logística
-* Miguel Ángel Pantoja Bas - Participante en el comité de Logística
 * Carlos Cote Medina - Participante en el comité de Programa
