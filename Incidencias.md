@@ -7,7 +7,7 @@
 | 4 | fix: Arreglada ejecuccion de tests en el wokflow | Cerrada |  |  |  |  |  |  |  | ENRIQUE  |
 | 5 | fix: Arreglado django.yaml | Cerrada |  |  |  |  |  |  |  | ENRIQUE   |
 | 6 | fix: Arreglada llamada a Codacy en django.yaml | Cerrada |  |  |  |  |  |  |  |  ENRIQUE  |
-| 7 | fix: Asistencia url arregladas | Cerrada |  |  |  |  |  |  |  | MOISES |
+| 7 | fix: Asistencia url arregladas | Cerrada |  |  |  |  | 12 de Diciembre de 2020 |  | 12 de Diciembre de 2020 | 0 |
 | 8 | fix: Arreglar migraciones y modelo de participacion | Cerrada |  |  |  |  |  |  |  | ENRIQUE   |
 | 9 | fix(asistencia): fixed issues from Codacy | Cerrada |  |  |  |  |  |  |  | COTE  |
 | 10 | fix: Pull Request #42 | Cerrada |  |  |  |  | 1 de Enero de 2021 |  | 2 de Enero de 2021 | 1 |
