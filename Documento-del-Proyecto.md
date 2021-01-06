@@ -12,7 +12,6 @@ Este proyecto ha consistido en el desarrollo de una API con todo el programa de 
 | [Pantión Loza, Moisés](https://github.com/moipanloz) | HH | XX | YY | ZZ | II | Descripción breve |
 | [Pantoja Bas, Miquel Ángel](https://github.com/miguelpantoja89) | HH | XX | YY | ZZ | II | Descripción breve |
 | [Barba Roque, Enrique](https://github.com/enriquebarba97) | HH | XX | YY | ZZ | II | Descripción breve |
-| [Sánchez Rodríguez, Manuel](https://github.com/mansanrod4) | HH | XX | YY | ZZ | II | Descripción breve |
 | [Gracia Barroso, Adrián](https://github.com/adrgrabar) | HH | XX | YY | ZZ | II | Descripción breve |
 | **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve |
 
