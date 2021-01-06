@@ -17,4 +17,4 @@
 | 14 | fix: Arreglar update parcial en ponencia y registro | Cerrada |  |  |  |  |  |  |  | ENRIQUE   |
 | 15 | fix: Fixed location of travis.yml | Cerrada |  |  |  |  |  |  |  |MOISES    |
 | 16 | fix: Travis.yml | Cerrada |  |  |  |  |  |  |  |MOISES     |
-| 17 | fix: Arreglado Integracion Continua DJango | Cerrada |  |  |  |  |  |  |  |MOISES     |
+| 17 | fix: Arreglado Integracion Continua DJango | Cerrada |  |  |  |  | 6 de Enero de 2021 | Moisés Pantión Loza | 6 de Enero de 2021 | 0 |
