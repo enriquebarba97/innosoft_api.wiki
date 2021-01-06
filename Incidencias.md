@@ -13,7 +13,7 @@
 | 10 | fix: Pull Request #42 | Cerrada |  |  |  |  |  |  |  | MOISES  |
 | 11 | hotfix: User and system setup | Cerrada |  |  |  |  |  |  |  |MOISES   |
 | 12 | fix(programa): fixed update tests | Cerrada |  |  |  |  |  |  |  | COTE  |
-| 13 | fix: Tests Programa | Cerrada |  |  |  |  |  |  |  |MOISES    |
+| 13 | fix: Tests Programa | Cerrada |  |  |  |  | 3 de Enero de 2021 |  | 3 de Enero de 2021 | 0 |
 | 14 | fix: Arreglar update parcial en ponencia y registro | Cerrada |  |  |  |  |  |  |  | ENRIQUE   |
 | 15 | fix: Fixed location of travis.yml | Cerrada |  |  |  |  | 5 de Enero de 2021 |  | 5 de Enero de 2021 | 0 |
 | 16 | fix: Travis.yml | Cerrada |  |  |  |  | 5 de Enero de 2021 |  | 6 de Enero de 2021 | 1 |
