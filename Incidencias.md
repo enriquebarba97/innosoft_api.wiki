@@ -1,7 +1,32 @@
 
 | Incidencia | Commit relacionado | Estado | Tipo | Prioridad | Descripción | Abierto el día | Informado por | Asignado a | Fecha de resolución | Cantidad de días abierto |
 |-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|------------|-------------|-----------|
-| 1 | Merge sistema de Registro #40 | Cerrada | Incidente medio | Media | Al realizar las pruebas de programa surge un error debido a los permisos de acceso al contenido debido que no se encuentran  disponibles. Adjunto error (Creating test database for alias 'default'...) | 27 de Diciembre  de 2020 |  Carlos Cote | Enrique Barba | 28 de Diciembre de 2020 | 1 día |
-| 2 | Merge sistema de Registro #40 | Cerrada | Incidente medio | Media | Al realizar las pruebas de programa surge un error debido a los permisos de acceso al contenido debido que no se encuentran  disponibles. Adjunto error (Creating test database for alias 'default'...) | 27 de Diciembre  de 2020 |  Carlos Cote | Enrique Barba | 28 de Diciembre de 2020 | 1 día |
-| 3 | Merge sistema de Registro #40 | Cerrada | Incidente medio | Media | Al realizar las pruebas de programa surge un error debido a los permisos de acceso al contenido debido que no se encuentran  disponibles. Adjunto error (Creating test database for alias 'default'...) | 27 de Diciembre  de 2020 |  Carlos Cote | Enrique Barba | 28 de Diciembre de 2020 | 1 día |
-| 4 | Merge sistema de Registro #40 | Cerrada | Incidente medio | Media | Al realizar las pruebas de programa surge un error debido a los permisos de acceso al contenido debido que no se encuentran  disponibles. Adjunto error (Creating test database for alias 'default'...) | 27 de Diciembre  de 2020 |  Carlos Cote | Enrique Barba | 28 de Diciembre de 2020 | 1 día |
+| 1 | fix: Add restframework settings | |  |  | |  |   |  |  | ENRIQUE |
+| 2 | fix: Workflow movido a la carpeta correcta |  |  |  |  |  |  |  |  | ENRIQUE |
+| 3 | fix(ponente):Fixed create Ponente test | |  | | |  |   |  |  | COTE |
+|  | fix: Arreglada ejecuccion de tests en el wokflow |  |  |  |  |  |  |  |  | ENRIQUE  |
+|  | fix: Arreglado django.yaml |  |  |  |  |  |  |  |  | ENRIQUE   |
+|  | fix: Arreglada llamada a Codacy en django.yaml |  |  |  |  |  |  |  |  |  ENRIQUE  |
+|  |  fix: Asistencia url arregladas|  |  |  |  |  |  |  |  | MOISES |
+|  | fix: Arreglar migraciones y modelo de participacion |  |  |  |  |  |  |  |  | ENRIQUE   |
+|  | fix(asistencia): fixed issues from Codacy |  |  |  |  |  |  |  |  | COTE  |
+|  | fix: Pull Request #42 |  |  |  |  |  |  |  |  | MOISES  |
+|  |  hotfix: User and system setup|  |  |  |  |  |  |  |  |MOISES   |
+|  |  fix(programa): fixed update tests |  |  |  |  |  |  |  |  | COTE  |
+|  | fix: Tests Programa |  |  |  |  |  |  |  |  |MOISES    |
+|  | fix: Arreglar update parcial en ponencia y registro |  |  |  |  |  |  |  |  | ENRIQUE   |
+|  |  fix: Fixed location of travis.yml|  |  |  |  |  |  |  |  |MOISES    |
+|  | fix: Travis.yml |  |  |  |  |  |  |  |  |MOISES     |
+|  | fix: Arreglado Integracion Continua DJango |  |  |  |  |  |  |  |  |MOISES     |
+|  |  |  |  |  |  |  |  |  |  | |
+|  |  |  |  |  |  |  |  |  |  | |
+|  |  |  |  |  |  |  |  |  |  | |
+|  |  |  |  |  |  |  |  |  |  | |
+|  |  |  |  |  |  |  |  |  |  | |
+|  |  |  |  |  |  |  |  |  |  | |
+|  |  |  |  |  |  |  |  |  |  | |
+|  |  |  |  |  |  |  |  |  |  | |
+|  |  |  |  |  |  |  |  |  |  | |
+|  |  |  |  |  |  |  |  |  |  | |
+|  |  |  |  |  |  |  |  |  |  | |
+
