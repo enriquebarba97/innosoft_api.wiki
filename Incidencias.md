@@ -10,8 +10,8 @@
 | 7 | fix: Asistencia url arregladas | Cerrada |  |  |  |  |  |  |  | MOISES |
 | 8 | fix: Arreglar migraciones y modelo de participacion | Cerrada |  |  |  |  |  |  |  | ENRIQUE   |
 | 9 | fix(asistencia): fixed issues from Codacy | Cerrada |  |  |  |  |  |  |  | COTE  |
-| 10 | fix: Pull Request #42 | Cerrada |  |  |  |  |  |  |  | MOISES  |
-| 11 | hotfix: User and system setup | Cerrada |  |  |  |  |  |  |  |MOISES   |
+| 10 | fix: Pull Request #42 | Cerrada |  |  |  |  | 1 de Enero de 2021 |  | 2 de Enero de 2021 | 1 |
+| 11 | hotfix: User and system setup | Cerrada |  |  |  |  | 2 de Enero de 2021 |  | 2 de Enero de 2021 | 0 |
 | 12 | fix(programa): fixed update tests | Cerrada |  |  |  |  |  |  |  | COTE  |
 | 13 | fix: Tests Programa | Cerrada |  |  |  |  | 3 de Enero de 2021 |  | 3 de Enero de 2021 | 0 |
 | 14 | fix: Arreglar update parcial en ponencia y registro | Cerrada |  |  |  |  |  |  |  | ENRIQUE   |
