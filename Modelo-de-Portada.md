@@ -13,7 +13,7 @@
 * Gracia Barroso, Adrián
 * Pantión Loza, Moisés
 * Pantoja Bas, Miguel Ángel
-* Sánchez Rodríguez, Manuel
+
 
 # Enlaces de interés:
 * [Repositorio del código](https://github.com/enriquebarba97/innosoft_api)
