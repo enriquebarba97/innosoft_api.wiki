@@ -1,13 +1,13 @@
 
 | Incidencia | Commit relacionado | Estado | Tipo | Prioridad | Descripción | Abierto el día | Informado por | Asignado a | Fecha de resolución | Cantidad de días abierto |
 |-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|------------|-------------|-----------|
-| 1 | fix: Add restframework settings | Cerrada |  |  | |  |   |  |  | ENRIQUE |
+| 1 | fix: Add restframework settings | Cerrada | Incidente Alto | Graves |En otras ramas no se dispone de rest framework en el archivo de settings y por tanto no se puede construir la API debido a errores de compatibilidad | 28 de Noviembre de 2020|  Miguel Ángel Pantoja | Enrique Barba  | 28 de Noviembre de 2020 | 0 días |
 | 2 | fix: Workflow movido a la carpeta correcta | Cerrada |  |  |  |  |  |  |  | ENRIQUE |
 | 3 | fix(ponente):Fixed create Ponente test | Cerrada |  | | |  |   |  |  | COTE |
 | 4 | fix: Arreglada ejecuccion de tests en el wokflow | Cerrada |  |  |  |  |  |  |  | ENRIQUE  |
 | 5 | fix: Arreglado django.yaml | Cerrada |  |  |  |  |  |  |  | ENRIQUE   |
-| 6 | fix: Arreglada llamada a Codacy en django.yaml | Cerrada |  |  |  |  |  |  |  |  ENRIQUE  |
-| 7 | fix: Asistencia url arregladas | Cerrada |  |  | Las url de asistencia no funcionan de forma correcta, no redirige al sitio correcto | 12 de Diciembre de 2020 |  |  | 12 de Diciembre de 2020 | 0 |
+| 6 | fix: Arreglada llamada a Codacy en django.yaml | Cerrada | Incidencia media | Media | Cuando se realiza una pull request o un merge  en la rama develop se ejecuta el workflow de pruebas y se realiza el coverage de Codacy pero se produce el error (TabError: inconsistent use of tabs and spaces in indentation) | 7 Diciembre de 2020 | Miguel Ángel Pantoja | Enrique Barba | 8 de Diciembre de 2020 |  1 día |
+| 7 | fix: Asistencia url arregladas | Cerrada | Incidencia media | Media | Las url de asistencia no funcionan de forma correcta, no redirige al sitio correcto | 12 de Diciembre de 2020 | Carlos Cote | Moisés Pantión | 12 de Diciembre de 2020 | 0 |
 | 8 | fix: Arreglar migraciones y modelo de participacion | Cerrada |  |  |  |  |  |  |  | ENRIQUE   |
 | 9 | fix(asistencia): fixed issues from Codacy | Cerrada |  |  |  |  |  |  |  | COTE  |
 | 10 | fix: Pull Request #42 | Cerrada |  |  | Faltan dependencias tras haber creado las funciones del QR | 1 de Enero de 2021 |  |  | 2 de Enero de 2021 | 1 |
