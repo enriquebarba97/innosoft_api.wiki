@@ -236,12 +236,50 @@ En nuestro caso, no nos encontramos directamente con incidencias externas recibi
 |-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|------------|-------------|-----------|                                                                                                                                               
 | 6 | fix: Arreglada llamada a Codacy en django.yaml | Cerrada | Incidencia media | Media | Cuando se realiza una pull request o un merge  en la rama develop se ejecuta el workflow de pruebas y se realiza el coverage de Codacy pero se produce el error (TabError: inconsistent use of tabs and spaces in indentation) | 7 Diciembre de 2020 | Miguel Ángel Pantoja | Enrique Barba | 8 de Diciembre de 2020 |  1 día |
 
-## Gestión del código fuente (1.500 palabras aproximadamente) - COTE
+## Gestión del código fuente (1.500 palabras aproximadamente) - ENRIQUE
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
 * _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
 
-## Gestión de la construcción e integración continua (1.500 palabras aproximadamente) - ENRIQUE
+Para la gestión del código fuente de la aplicación, se ha creado un repositorio de Git en Github ([https://github.com/enriquebarba97/innosoft_api](https://github.com/enriquebarba97/innosoft_api)).
+
+En este repositorio se ha creado una rama principal llamada *develop* y se ha establecido un flujo de trabajo a la hora de desarrollar funcionalidades o arreglar bugs:
+
+ - Se crea una rama a partir de *develop*, siguiendo el esquema **tipo-nombre**, dónde el *nombre* es la funcionalidad o elemento afectado de la aplicación, y el tipo es uno de los siguientes:
+	 - *dev* para desarrollo de una nueva funcionalidad.
+	 - *fix* para la reparación de errores.
+	 - *test* para la modificación de tests.
+ - Se desarrolla la funcionalidad en esta rama.
+ - Se crea un *pull request* a la rama *develop* una vez la tarea está terminada. Tras resolver los conflictos que puedan surgir, este *pull request* debe ser revisado y aprobado por al menos una persona del equipo, tras lo cual se puede mergear a la rama base.
+
+Para garantizar que este flujo se cumpla, se ha configurado el repositorio de Github para que la rama *develop* este protegida, de manera que no se puedan subir *commits* directamente a ella, y que los *pull request* realizados a esta rama no puedan ser mergeados hasta que exista una revisión que lo apruebe.
+
+También se define el procedimiento para realizar los *commit*. Un *commit* debe suponer una unidad de trabajo completa. Esto es, los *commit* deben contener la implementación completa de una funcionalidad, o la corrección de un bug. Los *commit* no deben tener código sin terminar o no funcional.
+
+Para escribir los mensajes de los *commit* se sigue el siguiente formato:
+
+```bash
+<tipo>(<alcance>): <asunto>
+
+<cuerpo>
+```
+
+**Resumen del mensaje (primera línea):**
+
+ - Tipo
+	- **feat** (nueva funcionalidad)
+	- **fix** (arreglar errores)
+	- **docs** (cambios a la documentación)
+	- **style** (reparación de formato, sin cambios en el propio código)
+	- **refactor** (refactorización del código)
+	- **test** (añadir tests faltantes, refactorizar tests, sin cambios en el código )
+	- **chore** (cambios menores en el sistema de archivos y configuraciones, sin cambios en el código)
+- Alcance: elemento afectado por el commit. Opcional, puede omitirse en caso de que los cambios sean difíciles de asignar a un solo componente, o estos tengan efecto a nivel global o a gran parte del sistema.
+- Asunto: Pequeño resumen de los cambios realizados en el commit, de no más de 15 palabras
+
+**Cuerpo**: Una explicación más extensa de los cambios introducidos en el *commit*
+
+## Gestión de la construcción e integración continua (1.500 palabras aproximadamente) - COTE
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Proceso de integración continua que usa
 * Herramientas que está usando para dar soporte a ese proceso
