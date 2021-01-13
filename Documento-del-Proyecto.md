@@ -281,12 +281,30 @@ Para escribir los mensajes de los *commit* se sigue el siguiente formato:
 
 ## Gestión de la construcción e integración continua (1.500 palabras aproximadamente) - COTE
 
+### Proceso y Herramientas utilizadas
+
 Para gestionar la integración continua del proyecto, se comenzó utilizando el servicio Github Actions. Esta decisión se tomó a partir de diversos motivos:
 
 * En primer lugar, desconocíamos el servicio anteriormente, y como utilizamos Github a diario, pensamos que sería buena idea familiarizarnos con los otros servicios que ofrecen, y esta era la oportunidad perfecta. 
 * Por otro lado consideramos que era mas adecuado desde un punto de vista de optimización, ya que Github Actions poseería una integración mas nativa con el repositorio que otras herramientas de integración continua.
 
+Sin embargo, se acabó sustituyendo el servicio de Github Actions por el de Travis CI a petición del profesor. La finalidad de ambas herramientas era la misma: la automatización de los tests de forma automática. Ésto se llevaba en dos ocasiones diferentes: cuando se realizaba alguna modificación en el código, para asegurar que la modificación no afecta negativamente al resto del producto, y cuando se mergearan dos ramas distintas, para comprobar si la unión de ambas ramas, ya fuera automática o manual, no habia supuesto ningún problema en el resto del código. Pese a la integración a posteriori de Travis CI, se mantuvo a su vez la configuración de Github Actions, ya que, como supusimos, finalizaba múcho más rápido que la contraparte de Travis CI, lo cual nos permitía tomar ciertas decisiones mas rápidamente.
 
+Una vez realizados los tests automáticos, sus resultados eran analizados por la herramienta de Codacy. Con esto, obteníamos diversas métricas con la cual asegurar que el código desarrollado, los cambios realizados o las distintas ramas integradas eran de calidad, facilitaban su legibilidad y mantenibilidad, y lo más importante, cumplía las expectativas y la funcionalidad esperada.
+
+### Indicadores de calidad
+
+Para asegurar la calidad del producto desarrollado, se utilizaron las medidas ofrecidas por las herramientas previamente mencionadas. Si alguna de las medidas salía de los valores aceptables, se asignaba una nueva incidencia con el fin de arreglar el código. Esas medidas son las siguientes:
+
+* Porcentaje de tests pasados: en primer lugar, cualquier modificación realizada en el código debía pasar todos los tests creados hasta entonces. Esta medida, indicada por el servicio de Travis CI, fue la más importante durante el desarrollo, ya que, al contrario que el resto de medidas que podrían arreglarse un poco más tarde, que la modificación no pase todos los tests por completo es indicio de que la modificación rompe parte o totalidad del producto, lo cual es inadmisible. Medido en, como su nombre indica, el porcentaje de tests pasados frente al número de tests totales, su mínimo aceptable se estableció en 100%, es decir, todos los tests pasados correctamente. 
+
+* Cobertura de los tests: Mientras que el porcentaje de tests pasados nos afirma que las modificaciones realizadas, y el producto en general, cumplen sus funciones, la cobertura de los tests nos confirma si realmente los tests comprueban todo el código del proyecto. Pese a que todos los tests pasen satisfactoriamente, si la cobertura de los tests es baja, existe una probabilidad de que parte del código inexplorado por los tests contengan errores fatales. Por este motivo, y gracias a que el alcance del proyecto es bastante reducido, se definió un mínimo de cobertura, medido en el porcentaje de líneas de código cubiertas por tests frente al número total de líneas de código, del 90%.
+
+* "Issues" en el código: desde excepciones no manejadas correctamente hasta imports no utilizados. Esta métrica, justo después de la de nº de tests pasados, fue la que nos resulta más útil a la hora de elaborar un código limpio y de calidad. Medido en un porcentaje, contrastado con la media de la industria que es del 20%, nosotros decidimos ser mas permisivos y subirlo a un máximo del 35%.
+
+* Complejidad del código: la complejidad de código supone una medida muy importante, sobretodo en el ámbito de la asignatura. Nos permite controlar la complejidad, y con ella, la legibilidad, de nuestro código. Ésto derivará en un código entendible y, lo más importante, fácil de mantener. Medido en porcentaje de archivos del proyecto complejos, el objetivo fue de mantener la medida en el 0%.
+
+* Duplicación del código: Medido en el porcentaje de archivos con algún tipo de duplicación frente al numero total de archivos, esta medida también asegura la mantenibilidad y fácil lectura del código del proyecto. Sin embargo, debido a la pequeña envergadura del mismo, fue de las medidas menos estrictas, estableciendo un máximo aceptable del 20%.
 
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Proceso de integración continua que usa
