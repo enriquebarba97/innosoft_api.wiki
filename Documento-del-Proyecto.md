@@ -281,7 +281,7 @@ Para escribir los mensajes de los *commit* se sigue el siguiente formato:
 
 ## Gestión de la construcción e integración continua (1.500 palabras aproximadamente) - COTE
 
-### Proceso y Herramientas utilizadas
+### Proceso y Herramientas utilizadas (NOT DONE)
 
 Para gestionar la integración continua del proyecto, se comenzó utilizando el servicio Github Actions. Esta decisión se tomó a partir de diversos motivos:
 
