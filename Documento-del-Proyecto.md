@@ -280,6 +280,14 @@ Para escribir los mensajes de los *commit* se sigue el siguiente formato:
 **Cuerpo**: Una explicación más extensa de los cambios introducidos en el *commit*
 
 ## Gestión de la construcción e integración continua (1.500 palabras aproximadamente) - COTE
+
+Para gestionar la integración continua del proyecto, se comenzó utilizando el servicio Github Actions. Esta decisión se tomó a partir de diversos motivos:
+
+* En primer lugar, desconocíamos el servicio anteriormente, y como utilizamos Github a diario, pensamos que sería buena idea familiarizarnos con los otros servicios que ofrecen, y esta era la oportunidad perfecta. 
+* Por otro lado consideramos que era mas adecuado desde un punto de vista de optimización, ya que Github Actions poseería una integración mas nativa con el repositorio que otras herramientas de integración continua.
+
+
+
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Proceso de integración continua que usa
 * Herramientas que está usando para dar soporte a ese proceso
