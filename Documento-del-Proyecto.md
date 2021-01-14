@@ -284,6 +284,8 @@ Para escribir los mensajes de los *commit* se sigue el siguiente formato:
 
 ### Proceso y Herramientas utilizadas (NOT DONE)
 
+
+
 Para gestionar la integración continua del proyecto, se comenzó utilizando el servicio Github Actions. Esta decisión se tomó a partir de diversos motivos:
 
 * En primer lugar, desconocíamos el servicio anteriormente, y como utilizamos Github a diario, pensamos que sería buena idea familiarizarnos con los otros servicios que ofrecen, y esta era la oportunidad perfecta. 
@@ -306,6 +308,14 @@ Para asegurar la calidad del producto desarrollado, se utilizaron las medidas of
 * Complejidad del código: la complejidad de código supone una medida muy importante, sobretodo en el ámbito de la asignatura. Nos permite controlar la complejidad, y con ella, la legibilidad, de nuestro código. Ésto derivará en un código entendible y, lo más importante, fácil de mantener. Medido en porcentaje de archivos del proyecto complejos, el objetivo fue de mantener la medida en el 0%.
 
 * Duplicación del código: Medido en el porcentaje de archivos con algún tipo de duplicación frente al numero total de archivos, esta medida también asegura la mantenibilidad y fácil lectura del código del proyecto. Sin embargo, debido a la pequeña envergadura del mismo, fue de las medidas menos estrictas, estableciendo un máximo aceptable del 20%.
+
+Por otro lado, la plataforma nos ayudaba con el análisis de los **Bad Smells**, ciertas características o estructuras en el código que sugieren un mal diseño o implementación del código. Estos bad smells, pese a parecer bastante inocentes a simple vista, se van apilando uno sobre otro, y en proyectos de mayor envergadura o un tiempo de desarrollo mayor, cuanto más se tarde en detectarlos, mayor repercusión tendrán en el proyecto.
+
+En nuestro proyecto aparecieron todo tipo de bad smells, los cuales fuimos puliendo a medida que avanzaba el desarrollo. De entre todos, los que más destacaron fueron:
+
+* Imports sin utilizar: mientras que desarrollabamos gran parte de la funcionalidad del producto, importabamos todos los ficheros que suponíamos nos harían falta en algún momento. Esto sin embargo no siempre fue así, y estos imports sobrantes no siempre fueron eliminados como es debido.
+* Requisito de Docstrings: para un proyecto personal, o con un equipo muy pequeño, puede llegar a considerarse aceptable el no documentar los métodos del código. Sin embargo, teniendo en mente la mantenibilidad del producto, ya sea por nosotros mismos o por un grupo externo, documentar todo el código es un deber, aunque cabe decir que fue el bad smell que menos nos encontramos.
+* Bloques de código repetido: para facilitar la legibilidad del código, se deben evitar todo lo posible los bloques de código repetido, ya sea por tener la misma funcionalidad o la misma estructura. Principalmente nos surgieron por el segundo motivo: la estructura. La definición de los distintos tipos de permisos de Django y sus grupos asociados poseen todos la misma estructura, pero deben ser definidos uno por uno.
 
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Proceso de integración continua que usa
