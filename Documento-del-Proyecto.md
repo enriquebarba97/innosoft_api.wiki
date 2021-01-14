@@ -274,6 +274,7 @@ Para escribir los mensajes de los *commit* se sigue el siguiente formato:
 	- **refactor** (refactorización del código)
 	- **test** (añadir tests faltantes, refactorizar tests, sin cambios en el código )
 	- **chore** (cambios menores en el sistema de archivos y configuraciones, sin cambios en el código)
+	- **dep** (incorporación y cambios en herramientas de despliegue)
 - Alcance: elemento afectado por el commit. Opcional, puede omitirse en caso de que los cambios sean difíciles de asignar a un solo componente, o estos tengan efecto a nivel global o a gran parte del sistema.
 - Asunto: Pequeño resumen de los cambios realizados en el commit, de no más de 15 palabras
 
