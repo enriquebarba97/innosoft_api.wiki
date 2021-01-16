@@ -236,6 +236,8 @@ En nuestro caso, no nos encontramos directamente con incidencias externas recibi
 |-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|------------|-------------|-----------|                                                                                                                                               
 | 6 | fix: Arreglada llamada a Codacy en django.yaml | Cerrada | Incidencia media | Media | Cuando se realiza una pull request o un merge  en la rama develop se ejecuta el workflow de pruebas y se realiza el coverage de Codacy pero se produce el error (TabError: inconsistent use of tabs and spaces in indentation) | 7 Diciembre de 2020 | Miguel Ángel Pantoja | Enrique Barba | 8 de Diciembre de 2020 |  1 día |
 
+La herramienta que hemos utilizado para gestionar las incidencias ha sido un tablero de [Trello](https://trello.com/b/oKqIcJhh/innosoft-api-incidencias)
+, además dichas incidencias también han sido registradas siguiendo las plantillas anteriormente mencionadas en la [wiki](https://github.com/enriquebarba97/innosoft_api/wiki/Incidencias) de este repositorio.
 ## Gestión del código fuente (1.500 palabras aproximadamente) - ENRIQUE
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
