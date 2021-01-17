@@ -12,11 +12,11 @@
 * Pantoja Bas, Miguel Ángel
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: 6
+* Total de reuniones: 7
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 6
+* Total de reuniones virtuales: 7
 * Total de tiempo empleado en reuniones presenciales: 0 horas 0 minutos
-* Total de tiempo empleado en reuniones virtuales: 8 horas 50 minutos
+* Total de tiempo empleado en reuniones virtuales: 11 horas 56 minutos
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2020-01
