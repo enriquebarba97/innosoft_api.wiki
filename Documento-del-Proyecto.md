@@ -356,7 +356,7 @@ Las liberaciones del proyecto (las versiones del producto listas para el desplie
 Dicho esto, este esquema de versionado no se aplicará hasta alcanzada la versión 1.0, la cual está programada para la entrega M3 del día 18 de Enero de 2021. Esto se debe a que nuestro proyecto, a diferencia de aquellos que extienden Decide, posee una funcionalidad mínima durante el comienzo del desarrollo, al menos hasta lo que constaría como la versión 1.0. Si fuera necesario, se asignarían las versiones 2.0 y 3.0 a los entregables M4 y M5 respectivamente.
 
 **Licencia**
-El proyecto se encuentra bajo la licencia GNU Affero General Public License v3.0 con el fin de utilizar la misma licencia que rige el proyecto de [https://github.com/EGCETSII/decide](Decide) para así facilitar su futura integración, ya que es uno de los requisitos de esta licencia. 
+El proyecto se encuentra bajo la licencia GNU Affero General Public License v3.0 con el fin de utilizar la misma licencia que rige el proyecto de [https://github.com/EGCETSII/decide](Decide) para así facilitar su futura integración, ya que es uno de los requisitos de esta licencia. TODO Justificar
 
 ### Gestión de despliegue
 
@@ -393,7 +393,7 @@ Por último, ejecutamos el comando de Django _runserver_, el cual desplegará la
 
 **Heroku**
 
-Heroku es una plataforma en la que se nos permite desplegar aplicaciones en la web de forma gratuita. Para comenzar, se debe crear un proyecto en Heroku.  Una vez creado, se puede vincular el repositorio en GitHub al proyecto de Heroku. Ésto nos permite decirle a Heroku, mediante un archivo _Procfile_, los _dynos_ que forman nuestro proyecto. A su vez, podemos programar despliegues de actualización después de cada commit, los cuales esperan a que finalicen las herramientas de integración continua para no entrar en conflicto.
+Heroku es una plataforma en la que se nos permite desplegar aplicaciones en la web de forma gratuita. Para comenzar, se debe crear un proyecto en Heroku.  Una vez creado, se puede vincular el repositorio en GitHub al proyecto de Heroku. Ésto nos permite decirle a Heroku, mediante un archivo _Procfile_, los _dynos_ que forman nuestro proyecto. A su vez, podemos programar despliegues de actualización después de cada commit, los cuales esperan a que finalicen las herramientas de integración continua para no entrar en conflicto. [Enlace del despliegue](https://innosoft-api.herokuapp.com/).
 
 **Docker**
 
