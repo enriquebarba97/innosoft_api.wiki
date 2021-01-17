@@ -397,7 +397,7 @@ Heroku es una plataforma en la que se nos permite desplegar aplicaciones en la w
 
 **Docker**
 
-Para el despliegue de la aplicación mediante Docker, primero se deben seguir los pasos indicados en la wiki para instalar Docker ([Guía](https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_de_aplicaciones:_Contenedores)). Una vez completados y, al igual que en el despliegue en loca, haber clonado el repositorio, se debe acceder al directorio _docker_.
+Para el despliegue de la aplicación mediante Docker, primero se deben seguir los pasos indicados en la wiki para instalar Docker ([Guía](https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_de_aplicaciones:_Contenedores)). Una vez completados y, al igual que en el despliegue en local, haber clonado el repositorio, se debe acceder al directorio _docker_.
 
 `cd ./innosoft-api/docker`
 
@@ -405,7 +405,7 @@ En este directorio se encuentran todos los archivos relacionados con el desplieg
 
 `docker-compose up`
 
-Esto creara la imagen del proyecto y con ella, lanzará un contenedor. Una vez el despliegue se haya completado, se podrá acceder a la aplicación de forma idéntica que en el despliegue en local. Para detener el despliegue, se deberá utilizar el siguiente comando.
+Esto creará la imagen del proyecto y con ella, lanzará un contenedor. Una vez el despliegue se haya completado, se podrá acceder a la aplicación de forma idéntica que en el despliegue en local. Para detener el despliegue, se deberá utilizar el siguiente comando.
 
 `docker-compose down`
 
