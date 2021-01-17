@@ -332,27 +332,29 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 * Proceso definido para las entregas
 * Política de nombrado e identificación de los entregables
 
-## Ejercicio de propuesta de cambio - 
+## Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
 La propuesta de cambio que se presenta en esta sección es la siguiente:
 
 _Queremos que el código QR de verificación que se genera para el proceso de las asistencias incluyan, además del id del usuario y el id de la ponencia, un número que se genere de forma aleatoria._
 
-Para poder ejecutar este cambio primeramente se debería crear una incidencia en [Trello](https://trello.com/b/oKqIcJhh/innosoft-api-incidencias) siguiendo el enlace provisto en la sección de gestión de incidencias dentro de este mismo documento y seguir el proceso definido en la misma. En este caso la incidencia vendría recogida tal que:
+Para poder ejecutar este cambio primeramente se debería crear una incidencia en [Trello](https://trello.com/b/oKqIcJhh/innosoft-api-incidencias) siguiendo el enlace provisto en la sección de gestión de incidencias dentro de este mismo documento y seguir el proceso definido en la misma. Pongamos que el cambio ha sido propuesto por Miguel Ángel y se lo ha asignado a Enrique. En este caso la incidencia vendría recogida tal que:
 
-| #Incidencia | Commit relacionado | Estado| Tipo| Prioridad | Descripción| Abierto el día | Informado por |Asignado a | Fecha de resolución | Cantidad de días abierto |
+| Incidencia | Commit relacionado | Estado| Tipo| Prioridad | Descripción| Abierto el día | Informado por |Asignado a | Fecha de resolución | Cantidad de días abierto |
 |-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|------------|-------------|-----------|                                                                                                                                               
 | 19 | cambio: QR code | Abierta | Incidencia leve | Baja | Se desea añadir un numero aleatorio al código del QR | 17 Enero de 2021 | Miguel Ángel Pantoja | Enrique Barba | Pending | Pending |
 
-(Aunque la incidencia se deja recogida en Trello, para representarlo en GitHub lo hacemos con esta tabla. Además, asumimos que el cambio ha sido propuesto por Miguel Ángel y se la ha asignado a Enrique).
+(Aunque la incidencia se deja recogida en Trello, para representarlo en GitHub lo hacemos con esta tabla)
 
-A continuación, la persona asignada para resolver la incidencia debería realizar un pull de la rama develop y crearse una rama llamada cambio-propuesto en su repositorio local:
+A continuación, Enrique (la persona a la que se le ha asignado la incidencia) debería realizar un pull de la rama develop y crearse una rama llamada cambio-propuesto en su repositorio local:
 ```bash
+git checkout develop
 git pull
-git checkout -b cambio-propuesto
+git checkout -b cambio-qr
 ```
-La librería necesaria sería random y se tendría que importar añadiendo, en el fichero models.py,  dentro de la aplicación de Asistencia la siguiente línea:
+
+A continuación, una vez creada la rama en local sobre la que trabajar, procedemos a realizar el cambio. Como queremos generar un número aleatorio, necesitaremos la librería 'random' y se tendría que importar añadiendo, en el fichero models.py dentro de la aplicación de Asistencia (innosoft_api > innosoft_api > participacion > models.py ) la siguiente línea:
 
 `import random`
 
