@@ -351,9 +351,9 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de la con
 
 ### Gestión de liberaciones y entregas
 
-Las liberaciones del proyecto (las versiones del producto listas para el despliegue) seguirán la estructura siguiente: versión X.y, siendo "X" las distintas entregas planificadas, las cuales suponen un gran incremento en el proyecto frente a la anterior, y siendo "y" las modificaciones que se realicen al proyecto entre una iteración y otra.
+Las liberaciones del proyecto (las versiones del producto listas para el despliegue) seguirán la estructura siguiente: vX.y, siendo "X" las distintas entregas planificadas, las cuales suponen un gran incremento en el proyecto frente a la anterior, y siendo "y" las modificaciones que se realicen al proyecto entre una iteración y otra.
 
-Dicho esto, este esquema de versionado no se aplicará hasta alcanzada la versión 1.0, la cual está programada para la entrega M3 del día 18 de Enero de 2021. Esto se debe a que nuestro proyecto, a diferencia de aquellos que extienden Decide, posee una funcionalidad mínima durante el comienzo del desarrollo, al menos hasta lo que constaría como la versión 1.0. Si fuera necesario, se asignarían las versiones 1.1 y 1.2 a los entregables M4 y M5 respectivamente.
+Dicho esto, este esquema de versionado no se aplicará hasta alcanzada la versión v1.0, la cual está programada para la entrega M3 del día 18 de Enero de 2021. Esto se debe a que nuestro proyecto, a diferencia de aquellos que extienden Decide, posee una funcionalidad mínima durante el comienzo del desarrollo, al menos hasta lo que constaría como la versión 1.0. Si fuera necesario, se asignarían las versiones v1.1 y v1.2 a los entregables M4 y M5 respectivamente.
 
 **Licencia**
 El proyecto se encuentra bajo la licencia GNU Affero General Public License v3.0 con el fin de utilizar la misma licencia que rige el proyecto de [https://github.com/EGCETSII/decide](Decide) para así facilitar su futura integración, ya que es uno de los requisitos de esta licencia.
