@@ -330,7 +330,7 @@ Para asegurar la calidad del producto desarrollado, se utilizaron las medidas of
 
 * "Issues" en el código: desde excepciones no manejadas correctamente hasta imports no utilizados. Esta métrica, justo después de la de nº de tests pasados, fue la que nos resulta más útil a la hora de elaborar un código limpio y de calidad. Medido en un porcentaje, contrastado con la media de la industria que es del 20%, nosotros decidimos ser mas permisivos y subirlo a un máximo del 35%.
 
-* Complejidad del código: la complejidad de código supone una medida muy importante, sobretodo en el ámbito de la asignatura. Nos permite controlar la complejidad, y con ella, la legibilidad, de nuestro código. Ésto derivará en un código entendible y, lo más importante, fácil de mantener. Medido en porcentaje de archivos del proyecto complejos, el objetivo fue de mantener la medida en el 0%.
+* Complejidad del código: la complejidad de código supone una medida muy importante, sobretodo en el ámbito de la asignatura. Nos permite controlar la complejidad, y con ella, la legibilidad, de nuestro código. Esto derivará en un código entendible y, lo más importante, fácil de mantener. Medido en porcentaje de archivos del proyecto complejos, el objetivo fue de mantener la medida en el 0%.
 
 * Duplicación del código: Medido en el porcentaje de archivos con algún tipo de duplicación frente al numero total de archivos, esta medida también asegura la mantenibilidad y fácil lectura del código del proyecto. Sin embargo, debido a la pequeña envergadura del mismo, fue de las medidas menos estrictas, estableciendo un máximo aceptable del 20%.
 
@@ -393,7 +393,7 @@ Por último, ejecutamos el comando de Django _runserver_, el cual desplegará la
 
 **Heroku**
 
-Heroku es una plataforma en la que se nos permite desplegar aplicaciones en la web de forma gratuita. Para comenzar, se debe crear un proyecto en Heroku.  Una vez creado, se puede vincular el repositorio en GitHub al proyecto de Heroku. Ésto nos permite decirle a Heroku, mediante un archivo _Procfile_, los _dynos_ que forman nuestro proyecto. A su vez, podemos programar despliegues de actualización después de cada commit, los cuales esperan a que finalicen las herramientas de integración continua para no entrar en conflicto. [Enlace del despliegue](https://innosoft-api.herokuapp.com/).
+Heroku es una plataforma en la que se nos permite desplegar aplicaciones en la web de forma gratuita. Para comenzar, se debe crear un proyecto en Heroku.  Una vez creado, se puede vincular el repositorio en GitHub al proyecto de Heroku. Esto nos permite decirle a Heroku, mediante un archivo _Procfile_, los _dynos_ que forman nuestro proyecto. A su vez, podemos programar despliegues de actualización después de cada commit, los cuales esperan a que finalicen las herramientas de integración continua para no entrar en conflicto. [Enlace del despliegue](https://innosoft-api.herokuapp.com/).
 
 **Docker**
 
