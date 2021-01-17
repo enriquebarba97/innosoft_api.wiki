@@ -245,8 +245,11 @@ se explicarán los procesos, técnicas y herramientas para la gestión del códi
 
 Para la gestión del código fuente de la aplicación, se ha creado un repositorio de Git en Github ([https://github.com/enriquebarba97/innosoft_api](https://github.com/enriquebarba97/innosoft_api)).
 
-En este repositorio se ha creado una rama principal llamada *develop* y se ha establecido un flujo de trabajo a la hora de desarrollar funcionalidades o arreglar bugs:
+Este repositorio contiene las siguientes ramas de trabajo principales:
+ - *main*: Esta rama contiene la versión liberada más reciente de la aplicación. Su contenido solo se actualiza tras una *release*.
+ - *develop*: Es la rama que contiene la versión de desarrollo más reciente. Esta rama no debe contener trabajo sin terminar, ni funcionalidades o código a medias.
 
+Para incorporar nuevas funcionalidades, herramientas o arreglar bugs se ha establecido un flujo de trabajo. Los pasos a seguir para incorporar cambios al proyecto son los siguientes:
  - Se crea una rama a partir de *develop*, siguiendo el esquema **tipo-nombre**, dónde el *nombre* es la funcionalidad o elemento afectado de la aplicación, y el tipo es uno de los siguientes:
 	 - *dev* para desarrollo de una nueva funcionalidad.
 	 - *fix* para la reparación de errores.
@@ -276,11 +279,11 @@ Para escribir los mensajes de los *commit* se sigue el siguiente formato:
 	- **refactor** (refactorización del código)
 	- **test** (añadir tests faltantes, refactorizar tests, sin cambios en el código )
 	- **chore** (cambios menores en el sistema de archivos y configuraciones, sin cambios en el código)
-	- **dep** (incorporación y cambios en herramientas de despliegue)
 - Alcance: elemento afectado por el commit. Opcional, puede omitirse en caso de que los cambios sean difíciles de asignar a un solo componente, o estos tengan efecto a nivel global o a gran parte del sistema.
 - Asunto: Pequeño resumen de los cambios realizados en el commit, de no más de 15 palabras
 
 **Cuerpo**: Una explicación más extensa de los cambios introducidos en el *commit*
+
 
 ## Gestión de la construcción e integración continua
 
