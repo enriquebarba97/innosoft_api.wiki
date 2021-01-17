@@ -6,12 +6,12 @@
 * Milestone en el que se entrega la documentación: M3/M4
 
 # Miembros del equipo: 
-(TODO escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación))
-* Barba Roque, Enrique
-* Cote Medina, Carlos
-* Gracia Barroso, Adrián
-* Pantión Loza, Moisés
-* Pantoja Bas, Miguel Ángel
+
+* Barba Roque, Enrique - 10 
+* Cote Medina, Carlos - 9
+* Gracia Barroso, Adrián - 7 
+* Pantión Loza, Moisés - 8
+* Pantoja Bas, Miguel Ángel - 10
 
 # Documentos generados en el proyecto:
 
