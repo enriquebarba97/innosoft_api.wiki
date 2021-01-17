@@ -358,9 +358,15 @@ A continuación, una vez creada la rama en local sobre la que trabajar, procedem
 
 `import random`
 
-En la línea 26 de ese fichero models.py se tendría que modificar de la siguiente forma:
+Luego habría que generar el número aleatorio, en nuestro caso queremos que sea un número entre 1 y 999, por lo que la línea de código sería la siguiente: 
+
+`random.randint(1,999)`
+
+Solo queda añadir dicho número al código, por lo que habría que modificar la actual línea 26 de ese fichero models.py de la siguiente forma:
 
 `uncoded_string = "Usuario%s Ponencia%s Random%d" % (self.usuario.pk, self.ponencia.pk, random.randint(1,999))`
+
+
 
 ## Conclusiones y trabajo futuro - MOI o LIBRE
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
