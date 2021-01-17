@@ -1,6 +1,6 @@
 # InnoSoft API
 
-* Grupo 1 (1 o 2 según sea mañana o tarde)**TODO**
+* Grupo 1 y 2 (Adrián, Carlos y Moisés G1 | Miguel y Enrique G2 - Tutor Benavides)
 * ID de opera: **to be assigned**
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y gestión de la configuración
