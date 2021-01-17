@@ -356,7 +356,7 @@ Las liberaciones del proyecto (las versiones del producto listas para el desplie
 Dicho esto, este esquema de versionado no se aplicará hasta alcanzada la versión 1.0, la cual está programada para la entrega M3 del día 18 de Enero de 2021. Esto se debe a que nuestro proyecto, a diferencia de aquellos que extienden Decide, posee una funcionalidad mínima durante el comienzo del desarrollo, al menos hasta lo que constaría como la versión 1.0. Si fuera necesario, se asignarían las versiones 1.1 y 1.2 a los entregables M4 y M5 respectivamente.
 
 **Licencia**
-El proyecto se encuentra bajo la licencia GNU Affero General Public License v3.0 con el fin de utilizar la misma licencia que rige el proyecto de [https://github.com/EGCETSII/decide](Decide) para así facilitar su futura integración, ya que es uno de los requisitos de esta licencia. TODO Justificar
+El proyecto se encuentra bajo la licencia GNU Affero General Public License v3.0 con el fin de utilizar la misma licencia que rige el proyecto de [https://github.com/EGCETSII/decide](Decide) para así facilitar su futura integración, ya que es uno de los requisitos de esta licencia.
 
 ### Gestión de despliegue
 
@@ -444,8 +444,6 @@ Luego habría que generar el número aleatorio, en nuestro caso queremos que sea
 Solo queda añadir dicho número al código, por lo que habría que modificar la actual línea 26 de ese fichero models.py de la siguiente forma:
 
 `uncoded_string = "Usuario%s Ponencia%s Random%d" % (self.usuario.pk, self.ponencia.pk, random.randint(1,999))`
-
-COMPROBAR QUE HA FUNCIONADO COTE
 
 Una vez que hemos comprobado que nuestro cambio se ha realizado como queremos, tendríamos que realizar un commit a nuestra rama en local añadiendo los archivos modificados. Además, el commit debe llevar un mensaje siguiendo los estándares definidos en el apartado "Gestión del código fuente", por lo que los comandos a ejecutar serían los siguientes:
 
