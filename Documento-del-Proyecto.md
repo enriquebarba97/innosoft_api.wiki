@@ -33,6 +33,10 @@ Commits realizados: https://github.com/enriquebarba97/innosoft_api/commits?autho
 Horas: 
 
 -Carlos Cote Medina:
+[Commits realizados](https://github.com/enriquebarba97/innosoft_api/commits?author=carcotmed)
+
+Evidencia de las horas
+![horasMiguel](https://i.imgur.com/bTFufXJ.png)
 
 -Moisés Pantión Loza:
 
