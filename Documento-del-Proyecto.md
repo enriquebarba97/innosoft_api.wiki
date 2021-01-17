@@ -12,7 +12,7 @@ Este proyecto ha consistido en el desarrollo de una API con todo el programa de 
 | [Pantión Loza, Moisés](https://github.com/moipanloz) | 40++ | 23++ | 892 | 14 | 12 | Modelo de Asistencia, test de Programa y Modelos, TravisCI |
 | [Pantoja Bas, Miquel Ángel](https://github.com/miguelpantoja89) | 82++ | 25++ | 758++ | 11 | 14 | Custom command, App de Registro, Permisos, custom user,test de registro y de carga, App Programa y participación en otros incrementos|
 | [Barba Roque, Enrique](https://github.com/enriquebarba97) | HH | XX | YY | ZZ | II | Descripción breve |
-| [Gracia Barroso, Adrián](https://github.com/adrgrabar) | HH | 8 | 490 | 23 | 11 | Tests de vistas de participación, creación de asistencias, swagger e importación de datos desde excel |
+| [Gracia Barroso, Adrián](https://github.com/adrgrabar) | HH | 18 | 490 | 23 | 11 | Tests de vistas de participación, creación de asistencias, swagger e importación de datos desde excel |
 | **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
@@ -217,7 +217,7 @@ Cuando ya hayamos resuelto la incidencia, podremos pasar a la fase de cierre del
 #### Elementos de una incidencia:
 * Prioridad de la incidencia: Definiremos la escala de la prioridad de los incidentes en graves, medios y bajos atendiendo siempre al tipo de incidencia que se trate a la hora de determinar la prioridad en la resolución de los mismos.
 
-* Estado de la incidencia: Definiremos el estado de la incidendia en abierta o cerrada, para referirnos si se trata de una  incidencia que todavía no ha sido atendida y resuelta y  para aquellas que ya han sido resueltas respectivamente.
+* Estado de la incidencia: Definiremos el estado de la incidencia en abierta o cerrada, para referirnos si se trata de una  incidencia que todavía no ha sido atendida y resuelta y  para aquellas que ya han sido resueltas respectivamente.
 
 * Tipo de incidencia: Definiremos los incidentes en cuatro tipos. Incidentes críticos, incidentes altos, incidentes medios e incidentes bajos. Para definir de qué tipo es cada incidencia, nos basaremos en la cantidad de miembros del equipo que se vean afectados y el nivel de interrupción que esté causando dicho incidente. Este campo servirá para definir la prioridad que se le otorgue a una incidencia.
 
@@ -290,14 +290,14 @@ A continuación se expone un ejemplo de flujo de trabajo. Supongamos que queremo
  - Se trabaja sobre esta rama, realizando *commits* que contengan unidades de trabajo completas. Por ejemplo:
 ```bash
 feat(calculo): Desarrollo de suma y resta
-Creadas las funciones de suma y resta, asi como sus tests unitarios
+Creadas las funciones de suma y resta, así como sus tests unitarios
 ```
 ```bash
 feat(calculo): Desarrollo de multiplicacion y division
-Creadas las funciones de multiplicacion y division, asi como sus tests unitarios
+Creadas las funciones de multiplicacion y division, así como sus tests unitarios
 ```
 
-Tras haber acabado de implementar la funcionalidad *calculadora*, se crea un *pull request* a la rama de *develop*. Entonces, un miembro del equipo realizará una revisión del código. Si encontrase elementos que deberían se cambiados, se escribirá en los comentarios del *pull request* para notificar al autor. Tras implementar los cambios que se consideren oportunos, y una vez que no haya ningún otro problema con los elementos añadidos, se aprobará el *pull request* y se *mergeara* con la rama de *develop*
+Tras haber acabado de implementar la funcionalidad *calculadora*, se crea un *pull request* a la rama de *develop*. Entonces, un miembro del equipo realizará una revisión del código. Si encontrase elementos que deberían ser cambiados, se escribirá en los comentarios del *pull request* para notificar al autor. Tras implementar los cambios que se consideren oportunos, y una vez que no haya ningún otro problema con los elementos añadidos, se aprobará el *pull request* y se *mergeara* con la rama de *develop*
 
 Se ha establecido también un procedimiento estándar para realizar una *release* del programa:
 
@@ -316,7 +316,7 @@ Para gestionar la integración continua del proyecto, se comenzó utilizando el 
 * En primer lugar, desconocíamos el servicio anteriormente, y como utilizamos Github a diario, pensamos que sería buena idea familiarizarnos con los otros servicios que ofrecen, y esta era la oportunidad perfecta. 
 * Por otro lado consideramos que era mas adecuado desde un punto de vista de optimización, ya que Github Actions poseería una integración mas nativa con el repositorio que otras herramientas de integración continua.
 
-Sin embargo, se acabó sustituyendo el servicio de Github Actions por el de Travis CI a petición del profesor. La finalidad de ambas herramientas era la misma: la automatización de los tests de forma automática. Ésto se llevaba en dos ocasiones diferentes: cuando se realizaba alguna modificación en el código, para asegurar que la modificación no afecta negativamente al resto del producto, y cuando se mergearan dos ramas distintas, para comprobar si la unión de ambas ramas, ya fuera automática o manual, no habia supuesto ningún problema en el resto del código. Pese a la integración a posteriori de Travis CI, se mantuvo a su vez la configuración de Github Actions, ya que, como supusimos, finalizaba múcho más rápido que la contraparte de Travis CI, lo cual nos permitía tomar ciertas decisiones mas rápidamente.
+Sin embargo, se acabó sustituyendo el servicio de Github Actions por el de Travis CI a petición del profesor. La finalidad de ambas herramientas era la misma: la ejecución de los tests de forma automática. Esto se llevaba en dos ocasiones diferentes: cuando se realizaba alguna modificación en el código, para asegurar que la modificación no afecta negativamente al resto del producto, y cuando se mergearán dos ramas distintas, para comprobar si la unión de ambas ramas, ya fuera automática o manual, no había supuesto ningún problema en el resto del código. Pese a la integración a posteriori de Travis CI, se mantuvo a su vez la configuración de Github Actions, ya que, como supusimos, finalizaba mucho más rápido que la contraparte de Travis CI, lo cual nos permitía tomar ciertas decisiones mas rápidamente.
 
 Una vez realizados los tests automáticos, sus resultados eran analizados por la herramienta de Codacy. Con esto, obteníamos diversas métricas con la cual asegurar que el código desarrollado, los cambios realizados o las distintas ramas integradas eran de calidad, facilitaban su legibilidad y mantenibilidad, y lo más importante, cumplía las expectativas y la funcionalidad esperada.
 
