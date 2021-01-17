@@ -482,34 +482,15 @@ Una vez mergeado a develop, otro miembro del equipo (en nuestro ejemplo, ponemos
 
 ## Conclusiones y trabajo futuro
 
-Tras haber acabado la realización del proyecto, podemos concluir que 
-nos ha ayudado a experimentar el desarrollo "realista" de una aplicación, 
-teniendo que investigar el funcionamiento del sistema sobre el que queremos 
-trabajar, entendiendo sus funciones y sus anteriores decisiones de diseño y,
-posteriormente, aplicando nuestra propia funcionalidad, todo dentro del marco 
-ya establecido sobre el que tenemos que movernos.
+Tras haber acabado la realización del proyecto, podemos concluir que nos ha ayudado a experimentar el desarrollo "realista" de una aplicación, teniendo que investigar el funcionamiento del sistema sobre el que queremos trabajar, entendiendo sus funciones y sus anteriores decisiones de diseño y, posteriormente, aplicando nuestra propia funcionalidad, todo dentro del marco ya establecido sobre el que tenemos que movernos.
 
-Además, nos ha ayudado a pensar en futuro, ya que al mismo tiempo que estabamos 
-desarrollando el proyecto, pensábamos en posibles mejoras que podrían añadirse y que
-se comentan más abajo, proponiendose como trabajo para el siguiente curso.
+Además, nos ha ayudado a pensar en futuro, ya que al mismo tiempo que estabamos desarrollando el proyecto, pensábamos en posibles mejoras que podrían añadirse y que se comentan más abajo, proponiendose como trabajo para el siguiente curso.
 
-En un apartado más colaborativo, hemos adquirido experiencia en el ámbito de trabajar
-en grupo de forma simultánea. El uso de Git es indispensable hoy en día y a más
-miembros haya en un grupo trabajando a la vez, más problemas pueden suceder, por lo
-que hay que saber tratar con esta herramienta. Hemos tenido que investigar comandos de git
-que desconocíamos y nos hemos familiarizado con el uso de Git por consola, algo que nos
-va a resultar bastante útil ya que, aunque algo menos amigable que GitHub, GitDesktop u otras
-herramientas similares, es bastante más personalizable y se entiende mejor qué es lo que
-se está realizando en todo momento, por lo que nos llevamos bastante información nueva que 
-nos va a servir para todos los futuros proyectos que realicemos.
+En un apartado más colaborativo, hemos adquirido experiencia en el ámbito de trabajar en grupo de forma simultánea. El uso de Git es indispensable hoy en día y a más miembros haya en un grupo trabajando a la vez, más problemas pueden suceder, por lo que hay que saber tratar con esta herramienta. Hemos tenido que investigar comandos de git que desconocíamos y nos hemos familiarizado con el uso de Git por consola, algo que nos va a resultar bastante útil ya que, aunque algo menos amigable que GitHub, GitDesktop u otras herramientas similares, es bastante más personalizable y se entiende mejor qué es lo que se está realizando en todo momento, por lo que nos llevamos bastante información nueva que nos va a servir para todos los futuros proyectos que realicemos.
 
 ### Mejoras
 
-Dado que nuestro proyecto ha consistido en desarrollar una API, como trabajo
-para el siguiente curso proponemos el desarrollo de la interfaz visual y todo
-el apartado de fron-end, de forma que con ambas partes se pueda realizar una
-herramienta bastante útil para el desarrollo de las jornadas InnoSoft.
+Dado que nuestro proyecto ha consistido en desarrollar una API, como trabajo para el siguiente curso proponemos el desarrollo de la interfaz visual y todo el apartado de fron-end, de forma que con ambas partes se pueda realizar una herramienta bastante útil para el desarrollo de las jornadas InnoSoft.
 
-Además, sería interesante el insertar un lector de código QR en la vista
-para que se pueda abrir desde el móvil a la hora de regular las asistencias 
+Además, sería interesante el insertar un lector de código QR en la vista para que se pueda abrir desde el móvil a la hora de regular las asistencias 
 de las ponencias.
