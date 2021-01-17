@@ -31,7 +31,7 @@ Aunque no nos hemos integrado con ningún equipo como tal, si que nos hemos pues
 
 Esta organización ha sido bastante importante a la hora de obtener información sobre el funcionamiento interno de las jornadas, ya que de esta forma hemos podido tener de primera mano (especialmente con nuestros dos miembros que pertenecen a las jornadas) información relevante que nos ha permitido desarrollar la idea principal de forma rápida y sabiendo lo que se podía hacer y lo que no para posteriormente, proceder con el desarrollo.
 
-## Descripción del sistema (1.500 palabras aproximadamente)
+## Descripción del sistema
 
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
@@ -91,8 +91,7 @@ En segundo lugar, tenemos la app de programa, que presenta los modelos de Ponenc
 En tercer lugar, tenemos la app de participación que cuenta con un modelo de asistencia. Este modelo relaciona a un usuario con una ponencia a la que decide asistir, y posee un atributo que confirma si esa asistencia ha sido validada o no. A su vez, cada asistencia posee un código autogenerado y encriptado. Este código es ofrecido al usuario a través de la API mediante una imagen QR codificada en Base64. Al leer este QR se obtiene ese código autogenerado, el cual utilizará el staff de las jornadas para introducirlo en la API y, junto con sus credenciales de staff, validarán la asistencia del usuario. Se utiliza un valor autogenerado, y no un identificador numérico normal y corriente, con el fin de evitar que un usuario corriente escanee el qr, se de cuenta de que es el identificador de su asistencia, y intente abusar del sistema.
 
 
-
-## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## Visión global del proceso de desarrollo
 
 ### Diseño del proyecto
 A continuación se contará lo transcurrido a lo largo del diseño y desarrollo del proyecto, exponiendo las distintas versiones de diseño que han existido y como estas han ido evolucionando hasta el software que ha sido desarrollado finalmente.
@@ -156,7 +155,7 @@ La estrategia de commits consiste en el uso de un dialecto común para poder sab
 Para comunicarnos entre nosotros usamos **Telegram** debido a su comodidad, además de esto, realizamos reuniones semanales para discutir los avances realizados, ayudar a las personas que se encuentran atascadas y, normalmente, trabajar en grupo. Para las reuniones, debido a la situación en la que nos encontramos por la pandemia mundial del Covid-19, usamos la aplicación **Discord**, en la que podemos hacer llamadas grupales y compartir pantalla para poder exponer información o problemas a los compañeros y poder comunicarnos de manera eficaz.
 
 
-## Entorno de desarrollo (800 palabras aproximadamente)
+## Entorno de desarrollo
 
 El entorno de desarrollo que se ha utilizado por parte del equipo ha sido [Visual Studio Code](https://code.visualstudio.com/download) con la extensión para [Python](https://www.python.org/) (v2020.12.424452561) con la versión de python 3.8 tanto para sistemas operativos Windows 10 como Ubuntu 20.04. Para no tener problemas con las dependencias de este proyecto con las dependencias de otros proyectos en desarrollo presentes en nuestras máquinas utilizamos un [entorno virtual](https://docs.python.org/es/3/library/venv.html), en el que instalamos todas las dependencias proveyendo un nivel superior de encapsulación. Para la gestión del código fuente utilizamos la herramienta [git](https://git-scm.com/). Una vez trabajando en Visual studio Code se debe ejecutar el siguiente comando para seleccionar la versión de Python presente en nuestro entorno virtual:
 *  `Ctrl + Shift + P`
@@ -193,6 +192,7 @@ A continuación, se debe ejecutar el script de setup presente en la app de regis
 Una vez que se ha lanzado el proyecto, es necesario el uso de la herramienta de [Postman](https://www.postman.com/) para comprobar el uso de la API y para poder realizar las diferentes peticiones.
 
 ## Gestión de incidencias
+
 En esta sección abordaremos cual ha sido nuestro plan de gestión de incidencias a la hora de abordar este proyecto.
 ### Gestión de incidencias internas: 
 Enunciemos pues cuales son los pasos para seguir a la hora de realizar la gestión de incidencias que se producen internamente dentro de nuestro grupo de desarrollo, en definitiva, cual sería el flujo de la gestión de la incidencia.
@@ -282,11 +282,9 @@ Para escribir los mensajes de los *commit* se sigue el siguiente formato:
 
 **Cuerpo**: Una explicación más extensa de los cambios introducidos en el *commit*
 
-## Gestión de la construcción e integración continua (1.500 palabras aproximadamente) - COTE
+## Gestión de la construcción e integración continua
 
-### Proceso y Herramientas utilizadas (NOT DONE)
-
-
+### Proceso y Herramientas utilizadas
 
 Para gestionar la integración continua del proyecto, se comenzó utilizando el servicio Github Actions. Esta decisión se tomó a partir de diversos motivos:
 
