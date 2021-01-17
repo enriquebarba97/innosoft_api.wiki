@@ -490,7 +490,7 @@ En un apartado más colaborativo, hemos adquirido experiencia en el ámbito de t
 
 ### Mejoras
 
-Dado que nuestro proyecto ha consistido en desarrollar una API, como trabajo para el siguiente curso proponemos el desarrollo de la interfaz visual y todo el apartado de fron-end, de forma que con ambas partes se pueda realizar una herramienta bastante útil para el desarrollo de las jornadas InnoSoft.
+Dado que nuestro proyecto ha consistido en desarrollar una API, como trabajo para el siguiente curso proponemos el desarrollo de la interfaz visual y todo el apartado de front-end, de forma que con ambas partes se pueda realizar una herramienta bastante útil para el desarrollo de las jornadas InnoSoft.
 
 Además, sería interesante el insertar un lector de código QR en la vista para que se pueda abrir desde el móvil a la hora de regular las asistencias 
 de las ponencias.
