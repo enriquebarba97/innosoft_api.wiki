@@ -37,6 +37,12 @@ Horas:
 -Moisés Pantión Loza:
 
 -Miguel Ángel Pantoja Bas:
+[Commits realizados](https://github.com/enriquebarba97/innosoft_api/commits?author=miguelpantoja89)
+
+Evidencia de las horas
+
+![horasMiguel](https://i.ibb.co/T433rJK/toggle-Miguel.png)
+
 
 -Enrique Barba Roque:
 
