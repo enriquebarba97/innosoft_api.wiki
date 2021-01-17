@@ -11,7 +11,7 @@ Este proyecto ha consistido en el desarrollo de una API con todo el programa de 
 | [Pantoja Bas, Miquel Ángel](https://github.com/miguelpantoja89) | 83 | 29 | 758 | 11 | 14 | Custom command, App de Registro, Permisos, custom user,test de registro y de carga, App Programa y participación en otros incrementos|
 | [Barba Roque, Enrique](https://github.com/enriquebarba97) | 45 | 35 | 953 | 6 | 11 | Desarrollo de modelos y vistas de Programa, tests de registro y carga, workflow de Github Actions |
 | [Gracia Barroso, Adrián](https://github.com/adrgrabar) | 48 | 18 | 490 | 23 | 11 | Tests de vistas de participación, creación de asistencias, swagger e importación de datos desde excel |
-| **TOTAL** | 266  | 168 | 4114 | 64 | 58 | Descripción breve |
+| **TOTAL** | 266  | 168 | 4114 | 64 | 58 | --- |
 
 ### Evidencias
 
