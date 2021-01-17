@@ -450,37 +450,30 @@ COMPROBAR QUE HA FUNCIONADO COTE
 Una vez que hemos comprobado que nuestro cambio se ha realizado como queremos, tendríamos que realizar un commit a nuestra rama en local añadiendo los archivos modificados. Además, el commit debe llevar un mensaje siguiendo los estándares definidos en el apartado "Gestión del código fuente", por lo que los comandos a ejecutar serían los siguientes:
 
 ```bash
-git pipo TODO
+git commit
 ```
+Para este comando no hace falta pasarle el flag -m  ya que disponemos de un fichero .gitmessage para rellenar el mensaje del commit de manera que todos los desarrolladores sigan la misma estructura de mensaje.
 
 Una vez realizado el commit, debemos de hacer un push para que los cambios queden subidos en la rama correspondiente en remoto. Esto se hace de la siguiente forma:
 
 ```bash
-git pipo TODO
+git push --set-upstream origin nombre_rama
 ```
-
-Por último, Enrique debe de crear un pull-request para que otro miembro del equipo se encargue de comprobar que todo funciona correctamente. Para crear el pull request:
-
-```bash
-git pipo TODO
-```
-
+Por último, Enrique debe de crear un pull-request para que otro miembro del equipo se encargue de comprobar que todo funciona correctamente.
 Digamos que Adrián se va a encargar de hacer la revisión del cambio. Para ello el tendría que descargarse la rama cambio-qr en su repositorio local tal que:
 
 ```bash
-git pipo TODO
+git pull
+git checkout cambio-qr
 ```
 
 Una vez con la rama en local, comprueba que el cambio funciona como se espera. En caso negativo, si el fallo se soluciona de forma fácil y rápida, será él quien se encargue de arreglarlo, realizar un commit y un push. En caso de que el error sea más complejo, ha de informar a Enrique sobre el fallo que hay y será Enrique el encargado de solucionar el error realizando otro commit sobre la rama cambio-qr. Una vez arreglado el fallo (o si el cambio se realizó de manera correcta y funcionaba como se esperaba desde el principio), Adrián realiza una review al pull-request de forma que se quede listo para el mergeo en la rama que corresponda, en este caso, develop.
 
-```bash
-el review se hace con consola?
-```
 
 Por último, será otro miembro del equipo (para nuestro ejemplo, ponemos a Carlos) quien se encargue tanto de dar la última revisión (por encima) al código modificado como de arreglar los conflictos de merge en caso necesario:
 
 ```bash
-git pipo TODO
+git diff
 ```
 
 Una vez mergeado a develop, otro miembro del equipo (en nuestro ejemplo, ponemos a Moisés) será el encargado de descargar la última versión de la rama a la que se han mergeado los cambios (en este caso develop) y comprobar que todo funciona correctamente. Por último, Enrique (la persona que se ha encargado de realizar el cambio) tendrá que editar la incidencia para dejarla cerrada tal que:
