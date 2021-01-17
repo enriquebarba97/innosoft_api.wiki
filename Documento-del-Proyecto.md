@@ -10,7 +10,7 @@ Este proyecto ha consistido en el desarrollo de una API con todo el programa de 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 | [Cote Medina, Carlos](https://github.com/carcotmed) | HH | XX | YY | ZZ | II | Descripción breve |
 | [Pantión Loza, Moisés](https://github.com/moipanloz) | 40++ | 23++ | 892 | 14 | 12 | Modelo de Asistencia, test de Programa y Modelos, TravisCI |
-| [Pantoja Bas, Miquel Ángel](https://github.com/miguelpantoja89) | HH | XX | YY | ZZ | II | Descripción breve |
+| [Pantoja Bas, Miquel Ángel](https://github.com/miguelpantoja89) | 82++ | 25++ | 758++ | 11 | 14 | Custom command, App de Registro, Permisos, custom user,test de registro y de carga, App Programa y participación en otros incrementos|
 | [Barba Roque, Enrique](https://github.com/enriquebarba97) | HH | XX | YY | ZZ | II | Descripción breve |
 | [Gracia Barroso, Adrián](https://github.com/adrgrabar) | HH | 8 | 490 | 23 | 11 | Tests de vistas de participación, creación de asistencias, swagger e importación de datos desde excel |
 | **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve |
