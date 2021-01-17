@@ -1,5 +1,5 @@
 # Innosoft Api
-* Grupo: innosoft_api
+* Grupo 1 y 2 (Adrián, Carlos y Moisés G1 | Miguel y Enrique G2 - Tutor Benavides)
 * Curso 2020/2021
 * Asignatura: Evolución y gestión de la configuración.
 * Milestone en el que se entrega la documentación: M3
