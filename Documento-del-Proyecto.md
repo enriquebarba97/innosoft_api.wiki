@@ -8,11 +8,11 @@ Este proyecto ha consistido en el desarrollo de una API con todo el programa de 
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-| [Cote Medina, Carlos](https://github.com/carcotmed) | 52 | 46 | 1721 | 10 | 10 | Tests de programa, implementación de verificación QR, despliegue en Heroku y Docker |
+| [Cote Medina, Carlos](https://github.com/carcotmed) | 40 | 46 | 1721 | 10 | 10 | Tests de programa, implementación de verificación QR, despliegue en Heroku y Docker |
 | [Pantión Loza, Moisés](https://github.com/moipanloz) | 40++ | 40 | 892 | 14 | 12 | Modelo de Asistencia, test de Programa y Modelos, TravisCI |
 | [Pantoja Bas, Miquel Ángel](https://github.com/miguelpantoja89) | 82++ | 29++ | 758++ | 11 | 14 | Custom command, App de Registro, Permisos, custom user,test de registro y de carga, App Programa y participación en otros incrementos|
 | [Barba Roque, Enrique](https://github.com/enriquebarba97) | 50++ | 35 | 953 | 6 | 11 | Descripción breve |
-| [Gracia Barroso, Adrián](https://github.com/adrgrabar) | HH | 18 | 490 | 23 | 11 | Tests de vistas de participación, creación de asistencias, swagger e importación de datos desde excel |
+| [Gracia Barroso, Adrián](https://github.com/adrgrabar) | 48 | 18 | 490 | 23 | 11 | Tests de vistas de participación, creación de asistencias, swagger e importación de datos desde excel |
 | **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
@@ -21,6 +21,24 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Test: solo contar los test realizados por el equipo nuevos
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+
+# Evidencias
+
+Líneas de código de todos los integrantes del grupo: https://github.com/enriquebarba97/innosoft_api/graphs/contributors
+
+-Adrián Gracia Barroso:
+
+Commits realizados: https://github.com/enriquebarba97/innosoft_api/commits?author=adrgrabar
+
+Horas: 
+
+-Carlos Cote Medina:
+
+-Moisés Pantión Loza:
+
+-Miguel Ángel Pantoja Bas:
+
+-Enrique Barba Roque:
 
 ## Integración con otros Equipos
 
