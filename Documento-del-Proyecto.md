@@ -28,6 +28,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 * [Commits realizados](https://github.com/enriquebarba97/innosoft_api/commits?author=adrgrabar)
 * Evidencia de las horas 
+![horasAdrian](https://i.imgur.com/WcHJFSr.png)
 
 #### Carlos Cote Medina:
 
