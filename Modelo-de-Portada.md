@@ -18,4 +18,3 @@
 * [Repositorio del código](https://github.com/enriquebarba97/innosoft_api)
 * [Trello](https://trello.com/b/oKqIcJhh/innosoft-api-incidencias)
 * [Deploy en Heroku](https://innosoft-api.herokuapp.com)
-* 
