@@ -4,8 +4,6 @@ Este proyecto ha consistido en el desarrollo de una API con todo el programa de 
 
 ## Indicadores del Proyecto
 
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
-
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 | [Cote Medina, Carlos](https://github.com/carcotmed) | 40 | 46 | 1721 | 10 | 10 | Tests de programa, implementación de verificación QR, despliegue en Heroku y Docker |
@@ -51,8 +49,8 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 #### Enrique Barba Roque:
 
-* Commits realizados
-* Evidencia de las horas
+* * [Commits realizados](https://github.com/enriquebarba97/innosoft_api/commits?author=enriquebarba97)
+* Evidencia de las horas ![horasEnrique](https://i.imgur.com/beSTrDW.png)
 
 ## Integración con otros Equipos
 
@@ -444,8 +442,6 @@ Esto creará la imagen del proyecto y con ella, lanzará un contenedor. Una vez 
 Esto detendrá el contenedor, pero no se perderán los datos almacenados en la aplicación.
 
 ## Ejercicio de propuesta de cambio
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
-
 La propuesta de cambio que se presenta en esta sección es la siguiente:
 
 _Queremos que el código QR de verificación que se genera para el proceso de las asistencias incluyan, además del id del usuario y el id de la ponencia, un número que se genere de forma aleatoria._
