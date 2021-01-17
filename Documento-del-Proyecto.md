@@ -43,7 +43,7 @@ Este proyecto ha consistido en el desarrollo de una API con todo el programa de 
 
 #### Enrique Barba Roque:
 
-* * [Commits realizados](https://github.com/enriquebarba97/innosoft_api/commits?author=enriquebarba97)
+* [Commits realizados](https://github.com/enriquebarba97/innosoft_api/commits?author=enriquebarba97)
 * Evidencia de las horas ![horasEnrique](https://i.imgur.com/beSTrDW.png)
 
 ## Integración con otros Equipos
