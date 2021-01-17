@@ -238,10 +238,7 @@ En nuestro caso, no nos encontramos directamente con incidencias externas recibi
 
 La herramienta que hemos utilizado para gestionar las incidencias ha sido un tablero de [Trello](https://trello.com/b/oKqIcJhh/innosoft-api-incidencias)
 , además dichas incidencias también han sido registradas siguiendo las plantillas anteriormente mencionadas en la [wiki](https://github.com/enriquebarba97/innosoft_api/wiki/Incidencias) de este repositorio.
-## Gestión del código fuente (1.500 palabras aproximadamente) - ENRIQUE
-se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
-* _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
+## Gestión del código fuente
 
 Para la gestión del código fuente de la aplicación, se ha creado un repositorio de Git en Github ([https://github.com/enriquebarba97/innosoft_api](https://github.com/enriquebarba97/innosoft_api)).
 
@@ -254,10 +251,13 @@ Para incorporar nuevas funcionalidades, herramientas o arreglar bugs se ha estab
 	 - *dev* para desarrollo de una nueva funcionalidad.
 	 - *fix* para la reparación de errores.
 	 - *test* para la modificación de tests.
+	 - *dep* para la inclusión de herramientas de deployment
  - Se desarrolla la funcionalidad en esta rama.
  - Se crea un *pull request* a la rama *develop* una vez la tarea está terminada. Tras resolver los conflictos que puedan surgir, este *pull request* debe ser revisado y aprobado por al menos una persona del equipo, tras lo cual se puede mergear a la rama base.
 
-Para garantizar que este flujo se cumpla, se ha configurado el repositorio de Github para que la rama *develop* este protegida, de manera que no se puedan subir *commits* directamente a ella, y que los *pull request* realizados a esta rama no puedan ser mergeados hasta que exista una revisión que lo apruebe.
+Para garantizar que este flujo se cumpla, se ha configurado el repositorio de Github para que la rama *develop* este protegida, de manera que no se puedan subir *commits* directamente a ella, y que los *pull request* realizados a esta rama no puedan ser mergeados hasta que exista una revisión por parte de un miembro del equipo que lo apruebe.
+
+Adicionalmente, al realizar un *pull request* a la rama *develop*, se empiezan a ejecutar los tests de integración continua (tests unitarios de Django y análisis de Codacy). Por norma general, no se debe mergear el *pull request* si los tests unitarios de Django no pasan satisfactoriamente. Sin embargo, en algunos casos, se ha observado cierta inestabilidad en los servidores de Codacy, lo cual puede provocar que, al intentar enviar los datos de cobertura de código, el *workflow* de Github Actions devuelva un fallo general, aunque los tests unitarios hayan tenido éxito. Así, cuando se detecte un error en el *workflow* de Github Actions, se debe comprobar si el problema ha sido el mencionado anteriormente y, si es así, se permitirá mergear el *pull request*.
 
 También se define el procedimiento para realizar los *commit*. Un *commit* debe suponer una unidad de trabajo completa. Esto es, los *commit* deben contener la implementación completa de una funcionalidad, o la corrección de un bug. Los *commit* no deben tener código sin terminar o no funcional.
 
@@ -283,6 +283,28 @@ Para escribir los mensajes de los *commit* se sigue el siguiente formato:
 - Asunto: Pequeño resumen de los cambios realizados en el commit, de no más de 15 palabras
 
 **Cuerpo**: Una explicación más extensa de los cambios introducidos en el *commit*
+
+A continuación se expone un ejemplo de flujo de trabajo. Supongamos que queremos añadir una funcionalidad *calculadora* al componente de *calculo* de la aplicación.
+
+ - Se crea una rama nueva llamada *dev-calculadora*.
+ - Se trabaja sobre esta rama, realizando *commits* que contengan unidades de trabajo completas. Por ejemplo:
+```bash
+feat(calculo): Desarrollo de suma y resta
+Creadas las funciones de suma y resta, asi como sus tests unitarios
+```
+```bash
+feat(calculo): Desarrollo de multiplicacion y division
+Creadas las funciones de multiplicacion y division, asi como sus tests unitarios
+```
+
+Tras haber acabado de implementar la funcionalidad *calculadora*, se crea un *pull request* a la rama de *develop*. Entonces, un miembro del equipo realizará una revisión del código. Si encontrase elementos que deberían se cambiados, se escribirá en los comentarios del *pull request* para notificar al autor. Tras implementar los cambios que se consideren oportunos, y una vez que no haya ningún otro problema con los elementos añadidos, se aprobará el *pull request* y se *mergeara* con la rama de *develop*
+
+Se ha establecido también un procedimiento estándar para realizar una *release* del programa:
+
+ - Crear una rama *release-version*, donde *version* es el número de versión a liberar.
+ - Sobre esta rama se creará un *tag* con el número de versión, y una *release* de Github apuntando a esta etiqueta y con la información necesaria sobre la versión.
+ - Mergear la rama *release-version* en *main* y en *develop*. De esta forma, siempre tendremos en la rama *main* la versión oficial más reciente del proyecto.
+
 
 
 ## Gestión de la construcción e integración continua
