@@ -349,13 +349,13 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de la con
 
 ## Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente) - QUIEN SE ENCARGUE DE DEPLOYMENT
 
-### Gestión de liberaciones
+### Gestión de liberaciones y entregas
 
 Las liberaciones del proyecto (las versiones del producto listas para el despliegue) seguirán la estructura siguiente: versión X.y, siendo "X" las distintas entregas planificadas, las cuales suponen un gran incremento en el proyecto frente a la anterior, y siendo "y" las modificaciones que se realicen al proyecto entre una iteración y otra.
 
 Dicho esto, este esquema de versionado no se aplicará hasta alcanzada la versión 1.0, la cual está programada para la entrega M3 del día 18 de Enero de 2021. Esto se debe a que nuestro proyecto, a diferencia de aquellos que extienden Decide, posee una funcionalidad mínima durante el comienzo del desarrollo, al menos hasta lo que constaría como la versión 1.0. Si fuera necesario, se asignarían las versiones 2.0 y 3.0 a los entregables M4 y M5 respectivamente.
 
-**Licencia** TODO
+**Licencia**
 Proceso con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
 
 ### Gestión de despliegue
@@ -410,17 +410,6 @@ Esto creara la imagen del proyecto y con ella, lanzará un contenedor. Una vez e
 `docker-compose down`
 
 Esto detendrá el contenedor, pero no se perderán los datos almacenados en la aplicación.
-
-### Gestión de entregas
-
-TODO
-
-Como ya se mencion
-
-TODO
-
-* Proceso definido para las entregas
-* Política de nombrado e identificación de los entregables
 
 ## Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
