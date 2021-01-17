@@ -13,6 +13,8 @@
 * Pantión Loza, Moisés - 8
 * Pantoja Bas, Miguel Ángel - 10
 
+(1 menos implicación - 10 mayor implicación)
+
 # Documentos generados en el proyecto:
 
 * [Acta Fundacional](https://github.com/enriquebarba97/innosoft_api/wiki/Acta-Fundacional)
