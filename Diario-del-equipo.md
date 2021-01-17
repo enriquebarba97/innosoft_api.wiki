@@ -1,17 +1,15 @@
 # Innosoft Api
-* Grupo **TODO**
-* ID de opera:
+* Grupo: innosoft_api
 * Curso 2020/2021
 * Asignatura: Evolución y gestión de la configuración.
-* Milestone en el que se entrega la documentación: M1
+* Milestone en el que se entrega la documentación: M3
 
 # Miembros del grupo:
 * Barba Roque, Enrique 
 * Cote Medina, Carlos 
 * Gracia Barroso, Adrián 
 * Pantión Loza, Moisés 
-* Pantoja Bas, Miguel Ángel 
-* Sánchez Rodríguez, Manuel 
+* Pantoja Bas, Miguel Ángel
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: 6
@@ -104,7 +102,7 @@
 * Acuerdos tomados
   * Acuerdo 2020-05-01: Se decide que la defensa del M2 la realizaremos el 07/01/2021 a las 17:50
 
-## ACTA 2020-06
+## ACTA 2021-06
 
 **Fecha:** 03/01/2021
 
@@ -119,3 +117,19 @@
 
 * Acuerdos tomados
   * Acuerdo 2021-06-01: Dado que Manuel Sánchez Rodríguez no ha participado en el proyecto, no ha mostrado interés, apenas ha tenido comunicación con el resto del equipo y ha abandonado sus tareas de forma que los demás miembros han tenido que hacerse cargo, hemos decidido ponernos en contacto con el tutor para comunicarle la situación y dejar constancia.
+
+## ACTA 2021-07
+
+**Fecha:** 14/01/2021
+
+* Asistentes
+  * Barba Roque, Enrique 
+  * Cote Medina, Carlos 
+  * Gracia Barroso, Adrián 
+  * Pantión Loza, Moisés 
+  * Pantoja Bas, Miguel Ángel 
+
+**Motivo**: Reunión para revisar lo que queda de trabajo, distribuirlo y organizar la entrega del M3
+
+* Acuerdos tomados
+  * No hay acuerdos
