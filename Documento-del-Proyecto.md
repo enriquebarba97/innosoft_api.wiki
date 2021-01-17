@@ -9,9 +9,9 @@ Este proyecto ha consistido en el desarrollo de una API con todo el programa de 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 | [Cote Medina, Carlos](https://github.com/carcotmed) | 40 | 46 | 1721 | 10 | 10 | Tests de programa, implementación de verificación QR, despliegue en Heroku y Docker |
-| [Pantión Loza, Moisés](https://github.com/moipanloz) | 40++ | 40 | 892 | 14 | 12 | Modelo de Asistencia, test de Programa y Modelos, TravisCI |
-| [Pantoja Bas, Miquel Ángel](https://github.com/miguelpantoja89) | 82++ | 29++ | 758++ | 11 | 14 | Custom command, App de Registro, Permisos, custom user,test de registro y de carga, App Programa y participación en otros incrementos|
-| [Barba Roque, Enrique](https://github.com/enriquebarba97) | 50++ | 35 | 953 | 6 | 11 | Desarrollo de modelos y vistas de Programa, tests de registro y carga, workflow de Github Actions |
+| [Pantión Loza, Moisés](https://github.com/moipanloz) | 50 | 40 | 892 | 14 | 12 | Modelo de Asistencia, test de Programa y Modelos, TravisCI |
+| [Pantoja Bas, Miquel Ángel](https://github.com/miguelpantoja89) | 83 | 29 | 758 | 11 | 14 | Custom command, App de Registro, Permisos, custom user,test de registro y de carga, App Programa y participación en otros incrementos|
+| [Barba Roque, Enrique](https://github.com/enriquebarba97) | 45 | 35 | 953 | 6 | 11 | Desarrollo de modelos y vistas de Programa, tests de registro y carga, workflow de Github Actions |
 | [Gracia Barroso, Adrián](https://github.com/adrgrabar) | 48 | 18 | 490 | 23 | 11 | Tests de vistas de participación, creación de asistencias, swagger e importación de datos desde excel |
 | **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve |
 
@@ -22,33 +22,37 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
-# Evidencias
+### Evidencias
 
-Líneas de código de todos los integrantes del grupo: https://github.com/enriquebarba97/innosoft_api/graphs/contributors
+* Líneas de código de todos los integrantes del grupo: https://github.com/enriquebarba97/innosoft_api/graphs/contributors
 
--Adrián Gracia Barroso:
+#### Adrián Gracia Barroso:
 
-Commits realizados: https://github.com/enriquebarba97/innosoft_api/commits?author=adrgrabar
+* [Commits realizados](https://github.com/enriquebarba97/innosoft_api/commits?author=adrgrabar)
+* Evidencia de las horas 
 
-Horas: 
+#### Carlos Cote Medina:
 
--Carlos Cote Medina:
-[Commits realizados](https://github.com/enriquebarba97/innosoft_api/commits?author=carcotmed)
+* [Commits realizados](https://github.com/enriquebarba97/innosoft_api/commits?author=carcotmed)
+* Evidencia de las horas
+![horasCarlos](https://i.imgur.com/bTFufXJ.png)
 
-Evidencia de las horas
-![horasMiguel](https://i.imgur.com/bTFufXJ.png)
+#### Moisés Pantión Loza:
 
--Moisés Pantión Loza:
+* [Commits realizados](https://github.com/enriquebarba97/innosoft_api/commits?author=Moipanloz)
+* Evidencia de las horas
+![horasMoises](https://i.imgur.com/9gwdiHF.jpg)
 
--Miguel Ángel Pantoja Bas:
-[Commits realizados](https://github.com/enriquebarba97/innosoft_api/commits?author=miguelpantoja89)
+#### Miguel Ángel Pantoja Bas:
 
-Evidencia de las horas
-
+* [Commits realizados](https://github.com/enriquebarba97/innosoft_api/commits?author=miguelpantoja89)
+* Evidencia de las horas
 ![horasMiguel](https://i.ibb.co/T433rJK/toggle-Miguel.png)
 
+#### Enrique Barba Roque:
 
--Enrique Barba Roque:
+* Commits realizados
+* Evidencia de las horas
 
 ## Integración con otros Equipos
 
