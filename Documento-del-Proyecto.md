@@ -335,5 +335,22 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 ## Ejercicio de propuesta de cambio - 
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
+La propuesta de cambio que se presenta en esta sección es que el código QR de verificación que se genera para el proceso de las asistencias incluyan, además del id del usuario y la ponencia, un número aleatorio que se genere gracias al uso de una librería de Python. 
+
+Para poder ejecutar este cambio primeramente se debería crear una incidencia en [Trello](https://trello.com/b/oKqIcJhh/innosoft-api-incidencias) siguiendo el enlace provisto en la sección de gestión de incidencias dentro de este mismo documento y seguir el proceso definido en la misma.
+
+A continuación, la persona asignada para resolver la incidencia debería realizar un pull de la rama develop y crearse una rama llamada cambio-propuesto en su repositorio local:
+```bash
+git pull
+git checkout -b cambio-propuesto
+```
+La librería necesaria sería random y se tendría que importar añadiendo, en el fichero models.py,  dentro de la aplicación de Asistencia la siguiente línea:
+
+`import random`
+
+En la línea 26 de ese fichero models.py se tendría que modificar de la siguiente forma:
+
+`uncoded_string = "Usuario%s Ponencia%s Random%d" % (self.usuario.pk, self.ponencia.pk, random.randint(1,999))`
+
 ## Conclusiones y trabajo futuro - MOI o LIBRE
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
