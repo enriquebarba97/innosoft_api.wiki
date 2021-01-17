@@ -8,7 +8,7 @@ Este proyecto ha consistido en el desarrollo de una API con todo el programa de 
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-| [Cote Medina, Carlos](https://github.com/carcotmed) | HH | XX | YY | ZZ | II | Descripción breve |
+| [Cote Medina, Carlos](https://github.com/carcotmed) | 52 | 40 | 1721 | 10 | 10 | Tests de programa, implementación de verificación QR, despliegue en Heroku y Docker |
 | [Pantión Loza, Moisés](https://github.com/moipanloz) | 40++ | 23++ | 892 | 14 | 12 | Modelo de Asistencia, test de Programa y Modelos, TravisCI |
 | [Pantoja Bas, Miquel Ángel](https://github.com/miguelpantoja89) | 82++ | 25++ | 758++ | 11 | 14 | Custom command, App de Registro, Permisos, custom user,test de registro y de carga, App Programa y participación en otros incrementos|
 | [Barba Roque, Enrique](https://github.com/enriquebarba97) | HH | XX | YY | ZZ | II | Descripción breve |
