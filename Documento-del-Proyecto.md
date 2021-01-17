@@ -339,7 +339,7 @@ La propuesta de cambio que se presenta en esta sección es la siguiente:
 
 _Queremos que el código QR de verificación que se genera para el proceso de las asistencias incluyan, además del id del usuario y el id de la ponencia, un número que se genere de forma aleatoria._
 
-Para poder ejecutar este cambio primeramente se debería crear una incidencia en [Trello](https://trello.com/b/oKqIcJhh/innosoft-api-incidencias) siguiendo el enlace provisto en la sección de gestión de incidencias dentro de este mismo documento y seguir el proceso definido en la misma. Pongamos que el cambio ha sido propuesto por Miguel Ángel y se lo ha asignado a Enrique. En este caso la incidencia vendría recogida tal que:
+Para poder ejecutar este cambio primeramente se debería crear una incidencia en [Trello](https://trello.com/b/oKqIcJhh/innosoft-api-incidencias) siguiendo el enlace provisto en la sección "Gestión de Incidencias" dentro de este mismo documento y seguir el proceso definido en la misma. Pongamos que el cambio ha sido propuesto por Miguel Ángel y se lo ha asignado a Enrique. En este caso la incidencia vendría recogida tal que:
 
 | Incidencia | Commit relacionado | Estado| Tipo| Prioridad | Descripción| Abierto el día | Informado por |Asignado a | Fecha de resolución | Cantidad de días abierto |
 |-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|------------|-------------|-----------|                                                                                                                                               
@@ -366,7 +366,49 @@ Solo queda añadir dicho número al código, por lo que habría que modificar la
 
 `uncoded_string = "Usuario%s Ponencia%s Random%d" % (self.usuario.pk, self.ponencia.pk, random.randint(1,999))`
 
+COMPROBAR QUE HA FUNCIONADO COTE
 
+Una vez que hemos comprobado que nuestro cambio se ha realizado como queremos, tendríamos que realizar un commit a nuestra rama en local añadiendo los archivos modificados. Además, el commit debe llevar un mensaje siguiendo los estándares definidos en el apartado "Gestión del código fuente", por lo que los comandos a ejecutar serían los siguientes:
+
+```bash
+git pipo TODO
+```
+
+Una vez realizado el commit, debemos de hacer un push para que los cambios queden subidos en la rama correspondiente en remoto. Esto se hace de la siguiente forma:
+
+```bash
+git pipo TODO
+```
+
+Por último, Enrique debe de crear un pull-request para que otro miembro del equipo se encargue de comprobar que todo funciona correctamente. Para crear el pull request:
+
+```bash
+git pipo TODO
+```
+
+Digamos que Adrián se va a encargar de hacer la revisión del cambio. Para ello el tendría que descargarse la rama cambio-qr en su repositorio local tal que:
+
+```bash
+git pipo TODO
+```
+
+Una vez con la rama en local, comprueba que el cambio funciona como se espera. En caso negativo, si el fallo se soluciona de forma fácil y rápida, será él quien se encargue de arreglarlo, realizar un commit y un push. En caso de que el error sea más complejo, ha de informar a Enrique sobre el fallo que hay y será Enrique el encargado de solucionar el error realizando otro commit sobre la rama cambio-qr. Una vez arreglado el fallo (o si el cambio se realizó de manera correcta y funcionaba como se esperaba desde el principio), Adrián realiza una review al pull-request de forma que se quede listo para el mergeo en la rama que corresponda, en este caso, develop.
+
+```bash
+el review se hace con consola?
+```
+
+Por último, será otro miembro del equipo (para nuestro ejemplo, ponemos a Carlos) quien se encargue tanto de dar la última revisión (por encima) al código modificado como de arreglar los conflictos de merge en caso necesario:
+
+```bash
+git pipo TODO
+```
+
+Una vez mergeado a develop, otro miembro del equipo (en nuestro ejemplo, ponemos a Moisés) será el encargado de descargar la última versión de la rama a la que se han mergeado los cambios (en este caso develop) y comprobar que todo funciona correctamente. Por último, Enrique (la persona que se ha encargado de realizar el cambio) tendrá que editar la incidencia para dejarla cerrada tal que:
+
+| Incidencia | Commit relacionado | Estado| Tipo| Prioridad | Descripción| Abierto el día | Informado por |Asignado a | Fecha de resolución | Cantidad de días abierto |
+|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|------------|-------------|-----------|                                                                                                                                               
+| 19 | cambio: QR code | Cerrada | Incidencia leve | Baja | Se desea añadir un numero aleatorio al código del QR | 17 Enero de 2021 | Miguel Ángel Pantoja | Enrique Barba | 17 Enero de 2021 | 0 |
 
 ## Conclusiones y trabajo futuro - MOI o LIBRE
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
