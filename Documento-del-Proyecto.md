@@ -455,7 +455,7 @@ herramientas similares, es bastante más personalizable y se entiende mejor qué
 se está realizando en todo momento, por lo que nos llevamos bastante información nueva que 
 nos va a servir para todos los futuros proyectos que realicemos.
 
-# Mejoras
+### Mejoras
 
 Dado que nuestro proyecto ha consistido en desarrollar una API, como trabajo
 para el siguiente curso proponemos el desarrollo de la interfaz visual y todo
