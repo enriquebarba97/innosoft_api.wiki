@@ -55,8 +55,8 @@ Como he dicho, la función de esta aplicación no es otra sino la de poder obten
 
 Esto tiene dos funcionalidades posibles: o bien como usuario quiero ver información de las ponencias y por lo tanto, mediante llamadas a la API consigo dicha información (actualmente en formato JSON debido a la falta de una vista); o bien consumo dicha información mediante la integración de la API en mi servicio web de forma que presente una vista para los usuarios y añada de esta forma una funcionalidad a mi aplicación. 
 
-**Inscripción:**
-Por último, tenemos la aplicación de  inscripción. Esta aplicación relaciona las otras dos y ofrece una herramienta que creemos que será de gran ayuda para el staff de las jornadas: verificación de asistencia mediante QR.
+**Participación:**
+Por último, tenemos la aplicación de participación. Esta aplicación relaciona las otras dos y ofrece una herramienta que creemos que será de gran ayuda para el staff de las jornadas: verificación de asistencia mediante QR.
 
 Primero, una vez hay un usuario y una ponencia registradas, dicho usuario puede inscribirse a esa ponencia para dejar por escrito que piensa (o quiere) asistir a dicha charla, pero como hemos visto este año, el recuento de la asistencia (especialmente en tiempos de pandemia donde las jornadas han de realizarse telemáticamente) tiene dos problemas:
 1. Es un proceso bastante tedioso y que hay que realizar a mano
@@ -348,9 +348,77 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de la con
 * Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto. 
 
 ## Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente) - QUIEN SE ENCARGUE DE DEPLOYMENT
-Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
-* Proceso definido para el despliegue
+
+### Gestión de liberaciones
+
+Las liberaciones del proyecto (las versiones del producto listas para el despliegue) seguirán la estructura siguiente: versión X.y, siendo "X" las distintas entregas planificadas, las cuales suponen un gran incremento en el proyecto frente a la anterior, y siendo "y" las modificaciones que se realicen al proyecto entre una iteración y otra.
+
+Dicho esto, este esquema de versionado no se aplicará hasta alcanzada la versión 1.0, la cual está programada para la entrega M3 del día 18 de Enero de 2021. Esto se debe a que nuestro proyecto, a diferencia de aquellos que extienden Decide, posee una funcionalidad mínima durante el comienzo del desarrollo, al menos hasta lo que constaría como la versión 1.0. Si fuera necesario, se asignarían las versiones 2.0 y 3.0 a los entregables M4 y M5 respectivamente.
+
+**Licencia** TODO
+Proceso con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
+
+### Gestión de despliegue
+
+**Django Local**
+
+En primer lugar, la forma más sencilla de desplegar el proyecto innosoft-api es en una máquina local. Antes que nada, necesitamos el código del proyecto, por lo que clonamos el repositorio.
+
+`git clone https://github.com/enriquebarba97/innosoft_api.git .`
+
+Se recomienda el uso de un entorno virtual de Python, pero no es estrictamente necesario. Para crear y utilizar un entorno virtual de Python, el procedimiento es el sigueinte:
+
+`python -m venv ./entorno_virtual`
+`source ./entorno_virtual`
+
+Una vez activado, si se desea, el entorno virtual, empezamos actualizando la herramienta Pip, la cual utilizaremos despues para instalar los requisitos del proyecto.
+
+`pip install --upgrade pip`
+
+Instalamos los requisitos del proyecto, definidos en el archivo _requirements.txt_.
+
+`pip install -r ./innosoft-api/requirements.txt`
+
+Para mayor comodidad, accedemos al directorio en el que se encuentra el archivo _manage.py_, a través del cual prepararemos y desplegaremos nuestra aplicación.
+
+`cd ./innosoft-api/innosoft-api`
+
+Una vez en el directorio, primero ejecutamos el comando personalizado _setup_, el cual prepara la base de datos, realiza las migraciones correspondientes y crea el superuser con uvus:"admin" y contraseña:"admin".
+
+`python ./manage.py setup`
+
+Por último, ejecutamos el comando de Django _runserver_, el cual desplegará la aplicación en _localhost:8000_.
+
+`python ./manage.py runserver`
+
+**Heroku**
+
+Heroku es una plataforma en la que se nos permite desplegar aplicaciones en la web de forma gratuita. Para comenzar, se debe crear un proyecto en Heroku.  Una vez creado, se puede vincular el repositorio en GitHub al proyecto de Heroku. Ésto nos permite decirle a Heroku, mediante un archivo _Procfile_, los _dynos_ que forman nuestro proyecto. A su vez, podemos programar despliegues de actualización después de cada commit, los cuales esperan a que finalicen las herramientas de integración continua para no entrar en conflicto.
+
+**Docker**
+
+Para el despliegue de la aplicación mediante Docker, primero se deben seguir los pasos indicados en la wiki para instalar Docker ([Guía](https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_de_aplicaciones:_Contenedores)). Una vez completados y, al igual que en el despliegue en loca, haber clonado el repositorio, se debe acceder al directorio _docker_.
+
+`cd ./innosoft-api/docker`
+
+En este directorio se encuentran todos los archivos relacionados con el despliegue del contenedor en Docker. Para ejecutar este despliegue, basta con ejecutar el siguiente comando:
+
+`docker-compose up`
+
+Esto creara la imagen del proyecto y con ella, lanzará un contenedor. Una vez el despliegue se haya completado, se podrá acceder a la aplicación de forma idéntica que en el despliegue en local. Para detener el despliegue, se deberá utilizar el siguiente comando.
+
+`docker-compose down`
+
+Esto detendrá el contenedor, pero no se perderán los datos almacenados en la aplicación.
+
+### Gestión de entregas
+
+TODO
+
+Como ya se mencion
+
+TODO
+
 * Proceso definido para las entregas
 * Política de nombrado e identificación de los entregables
 
